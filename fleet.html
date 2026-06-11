@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fleet & Tariff – Shubham Car Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Shubham Car Rentals</div>
+      <div class="nav-logo-tag">Premium Fleet Solutions</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="fleet.html" class="active">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="#fleet" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="#fleet" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item"><i class="fas fa-home"></i></a>
+    <a href="about.html" class="bottom-nav-item"><i class="fas fa-info-circle"></i></a>
+    <a href="services.html" class="bottom-nav-item"><i class="fas fa-gear"></i></a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill"><i class="fas fa-car"></i></div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item"><i class="fas fa-tags"></i></a>
+    <a href="gallery.html" class="bottom-nav-item"><i class="fas fa-image"></i></a>
+    <a href="contact.html" class="bottom-nav-item"><i class="fas fa-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- ═══════ PAGE HERO ═══════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="sr">
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Fleet &amp; Tariff</span></div>
+        <h1 class="page-hero-title">Our Premium<br/><em>Fleet</em> &amp; Tariff</h1>
+        <p class="page-hero-sub">From efficient economy sedans to spacious luxury vans — every vehicle in our fleet is AC-equipped, meticulously maintained, and ready for your next journey.</p>
+        <div class="hero-chips">
+          <span class="chip"><i class="fas fa-snowflake"></i> All AC Vehicles</span>
+          <span class="chip"><i class="fas fa-shield-alt"></i> Verified Chauffeurs</span>
+          <span class="chip"><i class="fas fa-file-invoice-dollar"></i> GST Billing</span>
+          <span class="chip"><i class="fas fa-headset"></i> 24/7 Support</span>
+        </div>
+        <a href="#fleet" class="btn-primary"><i class="fas fa-car"></i> Browse All Vehicles</a>
+      </div>
+      <div class="sr sr-right" style="position:relative;">
+        <div class="page-hero-img-wrap">
+          <img src="assets/img/innovahvp.jpg" alt="Premium fleet showcase"/>
+          <div class="hero-badge-float">
+            <div class="num">8+</div>
+            <div class="lbl">Vehicle<br/>Types</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FILTER BAR ═══════ -->
+<div class="filter-bar" id="filterBar">
+  <div class="container">
+    <div class="filter-inner">
+      <button class="filter-tab active" data-filter="all"><i class="fas fa-th"></i> All Vehicles</button>
+      <button class="filter-tab" data-filter="sedan"><i class="fas fa-car-side"></i> Sedans</button>
+      <button class="filter-tab" data-filter="suv"><i class="fas fa-truck"></i> SUVs</button>
+      <button class="filter-tab" data-filter="tempo"><i class="fas fa-bus"></i> Tempo Travellers</button>
+      <button class="filter-tab" data-filter="urbania"><i class="fas fa-bus-alt"></i> Urbania Vans</button>
+    </div>
+  </div>
+</div>
+<!-- ═══════ FLEET GRID ═══════ -->
+<section class="section-pad fleet-section" id="fleet">
+  <div class="container">
+
+    <!-- SEDANS -->
+    <div class="fleet-category" data-category="sedan">
+      <div class="fleet-category-header sr">
+        <div class="fleet-category-icon"><i class="fas fa-car-side"></i></div>
+        <div>
+          <div class="section-title" style="font-size:1.5rem;margin:0;">Sedans</div>
+          <div style="font-size:.82rem;color:var(--text-muted);margin-top:.15rem;">Economy &amp; Premium Sedans · AC · CNG / Petrol</div>
+        </div>
+        <span class="fleet-category-count">2 vehicles</span>
+      </div>
+      <div class="fleet-grid">
+
+        <!-- Swift Dzire / Etios -->
+        <article class="fleet-card sr" data-vehicle="Swift Dzire / Etios">
+          <div class="fleet-thumb">
+            <img src="assets/img/seden1.jpeg" alt="Maruti Swift Dzire" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Economy</span>
+            <span class="fleet-pill-alt">Most Popular</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Maruti Swift Dzire / Etios</div>
+            <div class="fleet-sub">Economy Sedan · CNG / Petrol · AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 5 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> CNG/Petrol</span>
+              <span class="fspec"><i class="fas fa-tag"></i> Best Value</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>1,200</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>2,200</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹15/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹220/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹600</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Maruti Swift Dzire / Etios')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Maruti%20Swift%20Dzire%20/%20Etios." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Ciaz / Honda City -->
+        <article class="fleet-card sr" data-vehicle="Ciaz / Honda City">
+          <div class="fleet-thumb">
+            <img src="assets/img/ciaz.jpg" alt="Ciaz / Honda City" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Premium Sedan</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Maruti Ciaz / Honda City</div>
+            <div class="fleet-sub">Premium Sedan · Petrol · AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 5 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> Climate AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> Petrol</span>
+              <span class="fspec"><i class="fas fa-star"></i> Premium</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>1,600</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>3,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹17/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹300/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹600</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Maruti Ciaz / Honda City')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Maruti%20Ciaz%20/%20Honda%20City." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- SUVs -->
+    <div class="fleet-category" data-category="suv">
+      <div class="fleet-category-header sr">
+        <div class="fleet-category-icon"><i class="fas fa-truck"></i></div>
+        <div>
+          <div class="section-title" style="font-size:1.5rem;margin:0;">SUVs</div>
+          <div style="font-size:.82rem;color:var(--text-muted);margin-top:.15rem;">Family &amp; Premium SUVs · AC · 7 Seater</div>
+        </div>
+        <span class="fleet-category-count">2 vehicles</span>
+      </div>
+      <div class="fleet-grid">
+
+        <!-- Ertiga / Kia Carens -->
+        <article class="fleet-card sr" data-vehicle="Ertiga / Kia Carens">
+          <div class="fleet-thumb">
+            <img src="assets/img/innovahvp.jpg" alt="Ertiga / Kia Carens" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">SUV</span>
+            <span class="fleet-pill-alt">Family Favourite</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Ertiga / Kia Carens</div>
+            <div class="fleet-sub">Family SUV · Petrol / CNG · AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 7 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> Petrol/CNG</span>
+              <span class="fspec"><i class="fas fa-luggage-cart"></i> Spacious</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>1,800</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>3,400</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹20/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹340/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹700</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Ertiga / Kia Carens')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Ertiga%20/%20Kia%20Carens." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Innova Crysta -->
+        <article class="fleet-card sr" data-vehicle="Toyota Innova Crysta">
+          <div class="fleet-thumb">
+            <img src="assets/img/crysta1.jpeg" alt="Toyota Innova Crysta" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Premium SUV</span>
+            <span class="fleet-pill-alt">Top Pick</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Toyota Innova Crysta</div>
+            <div class="fleet-sub">Premium SUV · Diesel · Dual AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 7 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> Dual AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> Diesel</span>
+              <span class="fspec"><i class="fas fa-star"></i> Premium</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>2,200</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>4,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹22/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹400/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹700</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Toyota Innova Crysta')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Toyota%20Innova%20Crysta." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- TEMPO TRAVELLERS -->
+    <div class="fleet-category" data-category="tempo">
+      <div class="fleet-category-header sr">
+        <div class="fleet-category-icon"><i class="fas fa-bus"></i></div>
+        <div>
+          <div class="section-title" style="font-size:1.5rem;margin:0;">Force Tempo Travellers</div>
+          <div style="font-size:.82rem;color:var(--text-muted);margin-top:.15rem;">Group Travel · AC · 12 &amp; 18 Seater</div>
+        </div>
+        <span class="fleet-category-count">2 variants</span>
+      </div>
+      <div class="fleet-grid">
+
+        <!-- Tempo 12 Seater -->
+        <article class="fleet-card sr" data-vehicle="Force Tempo Traveller 12 Seater">
+          <div class="fleet-thumb">
+            <img src="assets/img/tempo.jpg" alt="Tempo Traveller 12 Seater" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Group Travel</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Force Tempo Traveller</div>
+            <div class="fleet-sub">12 Seater · Diesel · AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 12 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> Diesel</span>
+              <span class="fspec"><i class="fas fa-mountain"></i> Outstation</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>2,500</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>5,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹30/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹450/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹1,000</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Force Tempo Traveller 12 Seater')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Force%20Tempo%20Traveller%2012%20Seater." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tempo 18 Seater -->
+        <article class="fleet-card sr" data-vehicle="Force Tempo Traveller 18 Seater">
+          <div class="fleet-thumb">
+            <img src="assets/img/tempo18.jpg" alt="Tempo Traveller 18 Seater" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Large Group</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Force Tempo Traveller</div>
+            <div class="fleet-sub">18 Seater · Diesel · AC</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 18 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="fspec"><i class="fas fa-gas-pump"></i> Diesel</span>
+              <span class="fspec"><i class="fas fa-suitcase-rolling"></i> Luggage</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>3,000</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>6,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹35/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹550/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹1,000</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Force Tempo Traveller 18 Seater')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Force%20Tempo%20Traveller%2018%20Seater." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- URBANIA -->
+    <div class="fleet-category" data-category="urbania">
+      <div class="fleet-category-header sr">
+        <div class="fleet-category-icon"><i class="fas fa-bus-alt"></i></div>
+        <div>
+          <div class="section-title" style="font-size:1.5rem;margin:0;">Force Urbania</div>
+          <div style="font-size:.82rem;color:var(--text-muted);margin-top:.15rem;">Luxury Vans · AC · 12 &amp; 16 Seater</div>
+        </div>
+        <span class="fleet-category-count">2 variants</span>
+      </div>
+      <div class="fleet-grid">
+
+        <!-- Urbania 12 Seater -->
+        <article class="fleet-card sr" data-vehicle="Force Urbania 12 Seater">
+          <div class="fleet-thumb">
+            <img src="assets/img/Force Urbania.jpg" alt="Force Urbania 12 Seater" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Luxury Van</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Force Urbania</div>
+            <div class="fleet-sub">12 Seater · Luxury AC Van</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 12 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> Luxury AC</span>
+              <span class="fspec"><i class="fas fa-star"></i> Premium</span>
+              <span class="fspec"><i class="fas fa-couch"></i> Recliner</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price na-cell" style="font-size:.75rem;color:var(--text-light);font-weight:500;">N/A</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>10,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹40/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹900/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹1,000</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Force Urbania 12 Seater')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Force%20Urbania%2012%20Seater." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Urbania 16 Seater -->
+        <article class="fleet-card sr" data-vehicle="Force Urbania 16 Seater">
+          <div class="fleet-thumb">
+            <img src="assets/img/force16.jpg" alt="Force Urbania 16 Seater" loading="lazy"/>
+            <div class="fleet-thumb-overlay"></div>
+            <span class="fleet-pill">Luxury Van</span>
+            <span class="fleet-pill-alt">Best for Events</span>
+          </div>
+          <div class="fleet-body">
+            <div class="fleet-name">Force Urbania</div>
+            <div class="fleet-sub">16 Seater · Luxury AC Van</div>
+            <div class="fleet-specs">
+              <span class="fspec"><i class="fas fa-users"></i> 16 Seats</span>
+              <span class="fspec"><i class="fas fa-snowflake"></i> Luxury AC</span>
+              <span class="fspec"><i class="fas fa-star"></i> Premium</span>
+              <span class="fspec"><i class="fas fa-music"></i> Entertainment</span>
+            </div>
+            <div class="card-tariff">
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span>
+                <span class="card-tariff-price na-cell" style="font-size:.75rem;color:var(--text-light);font-weight:500;">N/A</span>
+              </div>
+              <div class="card-tariff-row">
+                <span class="card-tariff-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span>
+                <span class="card-tariff-price"><sup>₹</sup>12,000</span>
+              </div>
+            </div>
+            <div class="card-tariff-extra">
+              <span class="extra-chip"><i class="fas fa-road"></i> ₹42/km extra</span>
+              <span class="extra-chip"><i class="fas fa-clock"></i> ₹1,000/hr extra</span>
+              <span class="extra-chip"><i class="fas fa-moon"></i> Beta ₹1,000</span>
+            </div>
+            <div class="fleet-footer">
+              <button class="btn-book" onclick="openModal('Force Urbania 16 Seater')"><i class="fas fa-calendar-check"></i> Book Now</button>
+              <a class="btn-enquire" href="https://wa.me/919884772416?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20the%20Force%20Urbania%2016%20Seater." target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ FULL TARIFF TABLE ═══════ -->
+<section class="section-pad tariff-section" id="tariff">
+  <div class="container">
+    <div class="tariff-section-header sr">
+      <span class="eyebrow">Full Tariff</span>
+      <h2 class="section-title">Complete Rate Card</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">All rates are inclusive of driver allowance. GST applicable as per government norms. Outstation minimum 300 km/day applies.</p>
+    </div>
+
+    <!-- Sedan & SUV Table -->
+    <h3 class="sr" style="font-family:var(--font-head);font-size:1.2rem;color:var(--text-heading);margin-bottom:1rem;display:flex;align-items:center;gap:.6rem;"><i class="fas fa-car-side" style="color:var(--blue);"></i> Sedans &amp; SUVs</h3>
+    <div class="tariff-table-wrap sr">
+      <table class="tariff-table">
+        <thead>
+          <tr>
+            <th>Limit / Type</th>
+            <th>Sedan<span class="th-vehicle">Swift Dzire / Etios</span></th>
+            <th>Premium Sedan<span class="th-vehicle">Ciaz / City</span></th>
+            <th>SUV<span class="th-vehicle">Ertiga / Carens</span></th>
+            <th>Premium SUV<span class="th-vehicle">Innova Crysta</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="section-row"><td colspan="5">City Packages · All AC</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span></td>
+            <td class="price-cell"><sup>₹</sup>1,200</td>
+            <td class="price-cell"><sup>₹</sup>1,600</td>
+            <td class="price-cell"><sup>₹</sup>1,800</td>
+            <td class="price-cell"><sup>₹</sup>2,200</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span></td>
+            <td class="price-cell"><sup>₹</sup>2,200</td>
+            <td class="price-cell"><sup>₹</sup>3,000</td>
+            <td class="price-cell"><sup>₹</sup>3,400</td>
+            <td class="price-cell"><sup>₹</sup>4,000</td>
+          </tr>
+          <tr class="section-row"><td colspan="5">Extra Charges</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-road"></i> Extra km rate</span></td>
+            <td class="price-cell"><sup>₹</sup>15/km</td>
+            <td class="price-cell"><sup>₹</sup>17/km</td>
+            <td class="price-cell"><sup>₹</sup>20/km</td>
+            <td class="price-cell"><sup>₹</sup>22/km</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-hourglass-half"></i> Extra hour rate</span></td>
+            <td class="price-cell"><sup>₹</sup>220/hr</td>
+            <td class="price-cell"><sup>₹</sup>300/hr</td>
+            <td class="price-cell"><sup>₹</sup>340/hr</td>
+            <td class="price-cell"><sup>₹</sup>400/hr</td>
+          </tr>
+          <tr class="section-row"><td colspan="5">Outstation</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-map-marked-alt"></i> OS min. km/day</span></td>
+            <td>300 km</td><td>300 km</td><td>300 km</td><td>300 km</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-route"></i> OS rate / km</span></td>
+            <td class="price-cell"><sup>₹</sup>15/km</td>
+            <td class="price-cell"><sup>₹</sup>17/km</td>
+            <td class="price-cell"><sup>₹</sup>20/km</td>
+            <td class="price-cell"><sup>₹</sup>22/km</td>
+          </tr>
+          <tr class="beta-row">
+            <td><span class="row-label"><i class="fas fa-moon"></i> Beta (night halt)</span></td>
+            <td class="price-cell"><sup>₹</sup>600</td>
+            <td class="price-cell"><sup>₹</sup>600</td>
+            <td class="price-cell"><sup>₹</sup>700</td>
+            <td class="price-cell"><sup>₹</sup>700</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Group Travel Table -->
+    <h3 class="sr" style="font-family:var(--font-head);font-size:1.2rem;color:var(--text-heading);margin-bottom:1rem;margin-top:2.5rem;display:flex;align-items:center;gap:.6rem;"><i class="fas fa-bus" style="color:var(--blue);"></i> Group Travel — Tempo &amp; Urbania</h3>
+    <div class="tariff-table-wrap sr">
+      <table class="tariff-table">
+        <thead>
+          <tr>
+            <th>Limit / Type</th>
+            <th>Tempo 12<span class="th-vehicle">Force Tempo Traveller</span></th>
+            <th>Tempo 18<span class="th-vehicle">Force Tempo Traveller</span></th>
+            <th>Urbania 12<span class="th-vehicle">Force Urbania</span></th>
+            <th>Urbania 16<span class="th-vehicle">Force Urbania</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="section-row"><td colspan="5">City Packages · All AC</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-clock"></i> 4 hrs / 40 km</span></td>
+            <td class="price-cell"><sup>₹</sup>2,500</td>
+            <td class="price-cell"><sup>₹</sup>3,000</td>
+            <td class="na-cell">N/A</td>
+            <td class="na-cell">N/A</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-sun"></i> 8 hrs / 80 km</span></td>
+            <td class="price-cell"><sup>₹</sup>5,000</td>
+            <td class="price-cell"><sup>₹</sup>6,000</td>
+            <td class="price-cell"><sup>₹</sup>10,000</td>
+            <td class="price-cell"><sup>₹</sup>12,000</td>
+          </tr>
+          <tr class="section-row"><td colspan="5">Extra Charges</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-road"></i> Extra km rate</span></td>
+            <td class="price-cell"><sup>₹</sup>30/km</td>
+            <td class="price-cell"><sup>₹</sup>35/km</td>
+            <td class="price-cell"><sup>₹</sup>40/km</td>
+            <td class="price-cell"><sup>₹</sup>42/km</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-hourglass-half"></i> Extra hour rate</span></td>
+            <td class="price-cell"><sup>₹</sup>450/hr</td>
+            <td class="price-cell"><sup>₹</sup>550/hr</td>
+            <td class="price-cell"><sup>₹</sup>900/hr</td>
+            <td class="price-cell"><sup>₹</sup>1,000/hr</td>
+          </tr>
+          <tr class="section-row"><td colspan="5">Outstation</td></tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-map-marked-alt"></i> OS min. km/day</span></td>
+            <td>300 km</td><td>300 km</td><td>300 km</td><td>300 km</td>
+          </tr>
+          <tr>
+            <td><span class="row-label"><i class="fas fa-route"></i> OS rate / km</span></td>
+            <td class="price-cell"><sup>₹</sup>30/km</td>
+            <td class="price-cell"><sup>₹</sup>35/km</td>
+            <td class="price-cell"><sup>₹</sup>40/km</td>
+            <td class="price-cell"><sup>₹</sup>42/km</td>
+          </tr>
+          <tr class="beta-row">
+            <td><span class="row-label"><i class="fas fa-moon"></i> Beta (night halt)</span></td>
+            <td class="price-cell"><sup>₹</sup>1,000</td>
+            <td class="price-cell"><sup>₹</sup>1,000</td>
+            <td class="price-cell"><sup>₹</sup>1,000</td>
+            <td class="price-cell"><sup>₹</sup>1,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════ TARIFF NOTES ═══════ -->
+<section class="section-pad notes-section">
+  <div class="container">
+    <div class="sr" style="text-align:center;margin-bottom:2rem;">
+      <span class="eyebrow">Important Notes</span>
+      <h2 class="section-title">Tariff Terms &amp; Conditions</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+    </div>
+    <div class="notes-grid">
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+        <div><h4>GST Applicable</h4><p>5% GST applicable on all hire charges as per Government of India norms. Clean, itemised invoices provided for all corporate bookings.</p></div>
+      </div>
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-map-marked-alt"></i></div>
+        <div><h4>Outstation Minimum</h4><p>A minimum of 300 km per day applies for all outstation trips. The OS rate per km includes both onward and return distance.</p></div>
+      </div>
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-moon"></i></div>
+        <div><h4>Beta / Night Halt</h4><p>Beta (driver night allowance) is charged per night when the driver stays overnight at the outstation destination.</p></div>
+      </div>
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-parking"></i></div>
+        <div><h4>Toll &amp; Parking</h4><p>All toll charges, parking fees, and state permits are borne by the customer and charged on actuals over the base tariff.</p></div>
+      </div>
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-plane-departure"></i></div>
+        <div><h4>Airport Transfers</h4><p>Airport pickups and drops have a fixed base rate. Waiting charges beyond 30 minutes apply at the extra-hour rate.</p></div>
+      </div>
+      <div class="note-card sr">
+        <div class="note-icon"><i class="fas fa-handshake"></i></div>
+        <div><h4>Corporate Contracts</h4><p>Monthly and long-term corporate packages available at negotiated rates with dedicated account manager and GST invoicing.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner sr">
+      <span class="eyebrow">Ready to Ride?</span>
+      <h2>Book Your Vehicle Today</h2>
+      <p>Call us anytime, WhatsApp us for instant confirmation, or drop your details and we'll get back within 10 minutes.</p>
+      <div class="cta-btns">
+        <a href="tel:+919884772416" class="btn-white"><i class="fas fa-phone"></i> Call Now</a>
+        <a href="contact.html" class="btn-outline-white"><i class="fas fa-envelope"></i> Send Enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fabs">
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></button>
+  <button class="fab fab-wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i><span class="fab-tip">WhatsApp Us</span></button>
+  <button class="fab fab-call" aria-label="Call us"><i class="fas fa-phone"></i><span class="fab-tip">Call Now</span></button>
+</div>
+
+<!-- ═══════ BOOKING MODAL ═══════ -->
+<div class="modal-backdrop" id="modalBackdrop" onclick="closeModalOutside(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title">Request a Booking</h3>
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-vehicle-tag" id="modalVehicleTag"><i class="fas fa-car"></i> <span id="modalVehicleName">Vehicle</span></div>
+    <form onsubmit="handleBooking(event)" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="bName">Full Name *</label>
+          <input class="form-input" type="text" id="bName" placeholder="Your name" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bPhone">Mobile Number *</label>
+          <input class="form-input" type="tel" id="bPhone" placeholder="+91 XXXXX XXXXX" required/>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="bDate">Travel Date *</label>
+          <input class="form-input" type="date" id="bDate" required/>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="bPackage">Package</label>
+          <select class="form-input" id="bPackage">
+            <option value="">Select package</option>
+            <option value="4hr">4 hrs / 40 km</option>
+            <option value="8hr">8 hrs / 80 km</option>
+            <option value="os">Outstation</option>
+            <option value="monthly">Monthly Contract</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="bRoute">Pickup Location / Route</label>
+        <input class="form-input" type="text" id="bRoute" placeholder="e.g. Chennai Airport → Ashok Nagar"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="bNote">Additional Notes</label>
+        <input class="form-input" type="text" id="bNote" placeholder="Any special requirements…"/>
+      </div>
+      <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send Booking Request</button>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

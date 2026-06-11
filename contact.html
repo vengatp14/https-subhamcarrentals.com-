@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us – Subham Car Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Subham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Subham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Subham Car Rentals</div>
+      <div class="nav-logo-tag">The One You Can Trust</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="fleet.html">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="fleet.html" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="fleet.html" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item"><i class="fas fa-home"></i></a>
+    <a href="about.html" class="bottom-nav-item"><i class="fas fa-info-circle"></i></a>
+    <a href="services.html" class="bottom-nav-item"><i class="fas fa-gear"></i></a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill"><i class="fas fa-car"></i></div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item"><i class="fas fa-tags"></i></a>
+    <a href="gallery.html" class="bottom-nav-item"><i class="fas fa-image"></i></a>
+    <a href="contact.html" class="bottom-nav-item active"><i class="fas fa-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- ═══════ PAGE HERO ═══════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="sr">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span>Contact</span>
+        </div>
+        <h1 class="page-hero-title">Let's Plan<br/>Your <em>Journey</em></h1>
+        <p class="page-hero-sub">Call us, WhatsApp us, or fill in the form — we confirm most bookings within 10 minutes. Our team is available 24 × 7, every single day of the year.</p>
+        <div class="hero-quick-contacts">
+          <a class="hqc-item" href="https://wa.me/919884772416" target="_blank" rel="noopener">
+            <div class="hqc-icon wa"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="hqc-label">WhatsApp</div>
+              <div class="hqc-value">+91 98847 72416</div>
+            </div>
+          </a>
+          <a class="hqc-item" href="tel:+919884772416">
+            <div class="hqc-icon call"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="hqc-label">Call Us</div>
+              <div class="hqc-value">+91 98847 72416</div>
+            </div>
+          </a>
+          <a class="hqc-item" href="mailto:bookings@subhamcarrentals.com">
+            <div class="hqc-icon mail"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="hqc-label">Email</div>
+              <div class="hqc-value">bookings@subhamcarrentals.com</div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="sr sr-right">
+        <div class="availability-card">
+          <h3>We're Available Now</h3>
+          <p>Instant booking confirmation — no waiting, no queues.</p>
+          <div class="avail-grid">
+            <div class="avail-item">
+              <div class="avail-item-label">Support Hours</div>
+              <div class="avail-item-val"><span class="avail-dot"></span>24 × 7 Live</div>
+            </div>
+            <div class="avail-item">
+              <div class="avail-item-label">Confirm In</div>
+              <div class="avail-item-val">≤ 10 minutes</div>
+            </div>
+            <div class="avail-item">
+              <div class="avail-item-label">Cities Covered</div>
+              <div class="avail-item-val">20 + Cities</div>
+            </div>
+            <div class="avail-item">
+              <div class="avail-item-label">Fleet Ready</div>
+              <div class="avail-item-val">100 + Cars</div>
+            </div>
+          </div>
+          <a href="https://wa.me/919884772416" target="_blank" rel="noopener" class="btn-wa-large">
+            <i class="fab fa-whatsapp" style="font-size:1.1rem;"></i> WhatsApp a Booking
+          </a>
+          <a href="tel:+919884772416" class="btn-call-large">
+            <i class="fas fa-phone"></i> Call Us Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ GARAGES ═══════ -->
+<section class="section-pad garages-bg" id="locations">
+  <div class="container">
+    <div class="garages-header sr">
+      <span class="eyebrow">Our Locations</span>
+      <h2 class="section-title">Registered Office &amp; Garages</h2>
+      <div class="title-bar"></div>
+      <p style="color:var(--text-muted);font-size:.95rem;max-width:520px;margin-inline:auto;line-height:1.8;">Three well-positioned facilities across Chennai — ensuring fast dispatch and round-the-clock vehicle availability.</p>
+    </div>
+    <div class="garages-grid">
+
+      <!-- Registered Office + Garage 1 -->
+      <div class="garage-card sr">
+        <div class="garage-card-top">
+          <div class="garage-badge regd">R</div>
+          <div>
+            <h3>Registered Office &amp; Garage 1</h3>
+            <span class="garage-tag primary"><i class="fas fa-star"></i> Main Office</span>
+          </div>
+        </div>
+        <div class="garage-card-body">
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="garage-info-label">Address</div>
+              <div class="garage-info-val">No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="garage-info-label">WhatsApp / Phone</div>
+              <div class="garage-info-val"><a href="https://wa.me/919884772416" style="color:var(--blue);font-weight:700;">+91 98847 72416</a></div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <div class="garage-info-label">Email</div>
+              <div class="garage-info-val"><a href="mailto:bookings@subhamcarrentals.com" style="color:var(--blue);font-weight:700;">bookings@subhamcarrentals.com</a></div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="garage-info-label">Operations</div>
+              <div class="garage-info-val">24 × 7, All Days</div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Mannivakkam+Chennai+600048" target="_blank" rel="noopener" class="garage-map-btn">
+            <i class="fas fa-map"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Garage 2 -->
+      <div class="garage-card sr">
+        <div class="garage-card-top">
+          <div class="garage-badge g2">G2</div>
+          <div>
+            <h3>Garage 2 — Ashok Nagar</h3>
+            <span class="garage-tag secondary"><i class="fas fa-warehouse"></i> Garage</span>
+          </div>
+        </div>
+        <div class="garage-card-body">
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="garage-info-label">Address</div>
+              <div class="garage-info-val">No. 1, 32nd Street, 6th Avenue, Ashok Nagar, Chennai – 600 083</div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="garage-info-label">Contact</div>
+              <div class="garage-info-val"><a href="tel:+919884772416" style="color:var(--blue);font-weight:700;">+91 98847 72416</a></div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-city"></i></div>
+            <div>
+              <div class="garage-info-label">Zone</div>
+              <div class="garage-info-val">West Chennai — T. Nagar, Vadapalani, Kodambakkam coverage</div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="garage-info-label">Operations</div>
+              <div class="garage-info-val">24 × 7, All Days</div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Ashok+Nagar+6th+Avenue+Chennai+600083" target="_blank" rel="noopener" class="garage-map-btn">
+            <i class="fas fa-map"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Garage 3 -->
+      <div class="garage-card sr">
+        <div class="garage-card-top">
+          <div class="garage-badge g3">G3</div>
+          <div>
+            <h3>Garage 3 — Thiruverkadu</h3>
+            <span class="garage-tag secondary"><i class="fas fa-warehouse"></i> Garage</span>
+          </div>
+        </div>
+        <div class="garage-card-body">
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <div class="garage-info-label">Address</div>
+              <div class="garage-info-val">No. 6, Kauveri Street, Lakshmi Nagar, Koladi, Thiruverkadu, Chennai – 600 077</div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <div class="garage-info-label">Contact</div>
+              <div class="garage-info-val"><a href="tel:+919884772416" style="color:var(--blue);font-weight:700;">+91 98847 72416</a></div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-city"></i></div>
+            <div>
+              <div class="garage-info-label">Zone</div>
+              <div class="garage-info-val">North West Chennai — Poonamallee, Ambattur, Avadi corridor</div>
+            </div>
+          </div>
+          <div class="garage-info-row">
+            <div class="garage-info-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <div class="garage-info-label">Operations</div>
+              <div class="garage-info-val">24 × 7, All Days</div>
+            </div>
+          </div>
+          <a href="https://maps.google.com/?q=Thiruverkadu+Koladi+Chennai+600077" target="_blank" rel="noopener" class="garage-map-btn">
+            <i class="fas fa-map"></i> Open in Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ENQUIRY FORM + CONTACT INFO ═══════ -->
+<section class="section-pad contact-main-bg" id="enquiry">
+  <div class="container">
+    <div class="contact-main-grid">
+
+      <!-- FORM -->
+      <div class="enquiry-form-wrap sr sr-left">
+        <div id="formContent">
+          <span class="eyebrow">Send an Enquiry</span>
+          <h2>Book or Get a Quote</h2>
+          <p>Fill in your trip details and we'll respond with the best options and pricing — typically within 10 minutes.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name <span>*</span></label>
+              <input type="text" class="form-control" placeholder="e.g. Ramesh Kumar" id="fname" required/>
+            </div>
+            <div class="form-group">
+              <label>Phone / WhatsApp <span>*</span></label>
+              <input type="tel" class="form-control" placeholder="+91 98XXX XXXXX" id="fphone" required/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" class="form-control" placeholder="you@example.com" id="femail"/>
+            </div>
+            <div class="form-group">
+              <label>Company / Organisation</label>
+              <input type="text" class="form-control" placeholder="Optional" id="fcompany"/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Pickup City <span>*</span></label>
+              <input type="text" class="form-control" placeholder="e.g. Chennai" id="fpickup" required/>
+            </div>
+            <div class="form-group">
+              <label>Drop City / Destination</label>
+              <input type="text" class="form-control" placeholder="e.g. Bangalore" id="fdrop"/>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Travel Date <span>*</span></label>
+              <input type="date" class="form-control" id="fdate" required/>
+            </div>
+            <div class="form-group">
+              <label>Vehicle Preference</label>
+              <select class="form-control" id="fvehicle">
+                <option value="">— Select —</option>
+                <option>Swift Dzire / Etios (Economy Sedan)</option>
+                <option>Maruti Ciaz / Honda City (Premium Sedan)</option>
+                <option>Ertiga / Kia Carens (Family SUV)</option>
+                <option>Toyota Innova Crysta (Premium SUV)</option>
+                <option>Force Tempo Traveller 12 Seater</option>
+                <option>Force Tempo Traveller 18 Seater</option>
+                <option>Force Urbania 12 Seater</option>
+                <option>Force Urbania 16 Seater</option>
+                <option>Not sure — advise me</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Service Type</label>
+            <div class="form-services-grid">
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-plane-arrival"></i> Airport</label>
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-briefcase"></i> Corporate</label>
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-road"></i> Outstation</label>
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-calendar-alt"></i> Monthly</label>
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-users"></i> Group</label>
+              <label class="service-check"><input type="checkbox"/><i class="fas fa-heart"></i> Wedding</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Additional Notes</label>
+            <textarea class="form-control" placeholder="Any special requirements, number of passengers, luggage, preferred pickup time…" id="fnotes"></textarea>
+          </div>
+
+          <button class="btn-submit" onclick="submitForm(event)">
+            <i class="fas fa-paper-plane"></i> Send Enquiry
+          </button>
+          <p class="form-note">
+            <i class="fas fa-lock" style="color:var(--blue);margin-right:4px;"></i>
+            Your details are safe with us. We'll only contact you regarding your booking.
+          </p>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <i class="fas fa-check-circle"></i>
+          <h3>Enquiry Received!</h3>
+          <p>Thank you! We've received your enquiry and will confirm your booking via WhatsApp or call within 10 minutes.</p>
+          <p style="margin-top:.75rem;">For urgent bookings call <strong><a href="tel:+919884772416" style="color:var(--blue);">+91 98847 72416</a></strong> directly.</p>
+        </div>
+      </div>
+
+      <!-- CONTACT INFO PANEL -->
+      <div class="contact-info-panel sr sr-right">
+
+        <div class="info-card">
+          <div class="info-card-icon wa"><i class="bi bi-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp Booking</h4>
+            <a href="https://wa.me/919884772416" target="_blank" rel="noopener" class="val">+91 98847 72416</a>
+            <p style="margin-top:.2rem;">Send trip details and get an instant reply. Fastest way to book.</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card-icon call"><i class="fas fa-phone"></i></div>
+          <div>
+            <h4>Phone — Operations</h4>
+            <a href="tel:+919841412416" class="val">+91 98414 12416</a>
+            <p style="margin-top:.2rem;">Speak directly with our operations team. Available 24 × 7.</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card-icon mail"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:bookings@subhamcarrentals.com" class="val" style="font-size:.85rem;">bookings@subhamcarrentals.com</a>
+            <p style="margin-top:.2rem;">For corporate contracts, GST billing queries &amp; multi-day bookings.</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div class="info-card-icon hrs"><i class="fas fa-clock"></i></div>
+          <div style="width:100%;">
+            <h4>Service Hours</h4>
+            <table class="hours-table">
+              <tr><td>Bookings</td><td class="hours-open">24 × 7 Always Open</td></tr>
+              <tr><td>Support Desk</td><td class="hours-open">24 × 7 Live Human</td></tr>
+              <tr><td>Office (Mannivakkam)</td><td>9:00 AM – 8:00 PM</td></tr>
+              <tr><td>Garage Dispatch</td><td class="hours-open">Round the Clock</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <div class="info-card" style="flex-wrap:wrap; gap:.85rem;">
+          <div style="font-size:.82rem;font-weight:700;color:var(--text-heading);width:100%;">Follow &amp; Connect</div>
+          <a href="#" aria-label="Facebook" style="display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--text-muted);transition:var(--transition);" onmouseover="this.style.color='#1877f2'" onmouseout="this.style.color=''">
+            <i class="fab fa-facebook-f" style="color:#1877f2;"></i> Facebook
+          </a>
+          <a href="#" aria-label="Instagram" style="display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--text-muted);" onmouseover="this.style.color='#e1306c'" onmouseout="this.style.color=''">
+            <i class="fab fa-instagram" style="color:#e1306c;"></i> Instagram
+          </a>
+          <a href="#" aria-label="LinkedIn" style="display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--text-muted);" onmouseover="this.style.color='#0a66c2'" onmouseout="this.style.color=''">
+            <i class="fab fa-linkedin-in" style="color:#0a66c2;"></i> LinkedIn
+          </a>
+          <a href="#" aria-label="YouTube" style="display:flex;align-items:center;gap:.4rem;font-size:.8rem;color:var(--text-muted);" onmouseover="this.style.color='#ff0000'" onmouseout="this.style.color=''">
+            <i class="fab fa-youtube" style="color:#ff0000;"></i> YouTube
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ TEAM CONTACTS ═══════ -->
+<section class="section-pad team-contact-section">
+  <div class="container">
+    <div class="team-contact-header sr">
+      <span class="eyebrow">Our Team</span>
+      <h2 class="section-title">Who You'll Speak To</h2>
+      <div class="title-bar"></div>
+      <p style="color:var(--text-muted);font-size:.95rem;max-width:480px;margin-inline:auto;line-height:1.8;">Real people, not bots. Here are the key contacts who manage your bookings and operations.</p>
+    </div>
+    <div class="team-contact-grid">
+      <div class="person-card sr">
+        <div class="person-avatar"><i class="fas fa-user-tie"></i></div>
+        <h3>Mr. L. Thirumal</h3>
+        <div class="person-role">Proprietor &amp; Founder</div>
+        <p style="font-size:.82rem;color:var(--text-muted);line-height:1.65;margin-bottom:1rem;">Retired Government Employee, Tamil Nadu Civil Supplies Corporation. Oversees policy, integrity and quality standards.</p>
+        <div class="person-contact-links">
+          <a href="https://wa.me/919884772416" target="_blank" rel="noopener" class="person-link wa-link">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </a>
+          <a href="tel:+919884772416" class="person-link call-link">
+            <i class="bi bi-telephone"></i> 98847 72416
+          </a>
+        </div>
+      </div>
+      <div class="person-card sr">
+        <div class="person-avatar"><i class="fas fa-briefcase"></i></div>
+        <h3>Mr. Ashokkumar Thirumal</h3>
+        <div class="person-role">Operations Manager · MBA (Logistics &amp; SCM)</div>
+        <p style="font-size:.82rem;color:var(--text-muted);line-height:1.65;margin-bottom:1rem;">15+ years in fleet logistics and supply chain. Handles all bookings, corporate accounts and day-to-day dispatch.</p>
+        <div class="person-contact-links">
+          <a href="https://wa.me/919841412416" target="_blank" rel="noopener" class="person-link wa-link">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </a>
+          <a href="tel:+919841412416" class="person-link call-link">
+            <i class="bi bi-telephone"></i> 98414 12416
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ MAP SECTION ═══════ -->
+<div class="map-section">
+  <div class="container">
+    <h2 class="sr">Find Our Registered Office</h2>
+    <p class="sr">No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</p>
+    <div class="map-frame-wrap sr">
+      <!-- Embedded Google Map for Mannivakkam area -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.967!2d80.1721!3d12.9251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU1JzMwLjQiTiA4MMKwMTAnMTkuNiJF!5e0!3m2!1sen!2sin!4v1699999999999"
+        width="100%" height="100%" style="border:0;display:block;" allowfullscreen=""
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Subham Car Rentals — Mannivakkam, Chennai">
+      </iframe>
+    </div>
+    <div class="map-links-strip sr">
+      <a href="https://maps.google.com/?q=Mannivakkam+Chennai+600048" target="_blank" rel="noopener" class="map-link-btn">
+        <i class="fas fa-map-marker-alt"></i> Registered Office & Garage 1 (Mannivakkam)
+      </a>
+      <a href="https://maps.google.com/?q=Ashok+Nagar+6th+Avenue+Chennai+600083" target="_blank" rel="noopener" class="map-link-btn">
+        <i class="fas fa-warehouse"></i> Garage 2 (Ashok Nagar)
+      </a>
+      <a href="https://maps.google.com/?q=Thiruverkadu+Koladi+Chennai+600077" target="_blank" rel="noopener" class="map-link-btn">
+        <i class="fas fa-warehouse"></i> Garage 3 (Thiruverkadu)
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ CTA ═══════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner sr">
+      <span class="eyebrow">Don't Wait</span>
+      <h2>Your Car Is Ready — Just Say the Word</h2>
+      <p>Thousands of satisfied clients across India trust Subham for every important journey. Be the next one.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/919884772416" target="_blank" rel="noopener" class="btn-white">
+          <i class="bi bi-whatsapp"></i> WhatsApp Now
+        </a>
+        <a href="tel:+919884772416" class="btn-outline-white">
+          <i class="bi bi-telephone"></i> +91 98847 72416
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fabs">
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <button class="fab fab-wa" aria-label="WhatsApp" onclick="window.open('https://wa.me/919884772416','_blank')">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tip">98847 72416</span>
+  </button>
+  <button class="fab fab-call" aria-label="Call us" onclick="window.location='tel:+919884772416'">
+    <i class="fas fa-phone"></i>
+    <span class="fab-tip">98847 72416</span>
+  </button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

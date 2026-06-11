@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shubham Car Rentals – India's Widest Car Rental Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link rel="stylesheet" href="assets/css/style.css"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Shubham Car Rentals</div>
+      <div class="nav-logo-tag">Premium Fleet Solutions</div>
+    </div>
+  </a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="fleet.html">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="fleet.html" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN (hamburger) -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="fleet.html" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- ═══════ BOTTOM MOBILE NAV (new) ═══════ -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item active" data-section="home">
+      <i class="fas fa-home"></i>
+      <!-- <span>Home</span> -->
+    </a>
+    <a href="about.html" class="bottom-nav-item" data-section="about">
+      <i class="fas fa-info-circle"></i>
+      <!-- <span>About</span> -->
+    </a>
+    <a href="services.html" class="bottom-nav-item" data-section="services">
+      <i class="fas fa-gear"></i>
+      <!-- <span>Services</span> -->
+    </a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill">
+        <i class="fas fa-car"></i>
+        <!-- <span>Book</span> -->
+      </div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item" data-section="tariff">
+      <i class="fas fa-tags"></i>
+      <!-- <span>Tariff</span> -->
+    </a>
+    <a href="gallery.html" class="bottom-nav-item" data-section="testimonials">
+      <i class="fas fa-image"></i>
+      <!-- <span>Gallery</span> -->
+    </a>
+    <a href="contact.html" class="bottom-nav-item" data-section="contact">
+      <i class="fas fa-envelope"></i>
+      <!-- <span>Contact</span> -->
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-strip" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-tag sr"><i class="fas fa-award"></i>Trusted by 10,000+ Corporates Across India</div>
+        <h1 class="hero-heading sr">India's Widest<br/><em>Car Rental</em><br/>Network</h1>
+        <p class="hero-sub sr">From seamless airport transfers to full-scale corporate fleet management — experience premium travel across 20+ cities with verified chauffeurs and 24/7 support.</p>
+        <div class="hero-chips sr">
+          <span class="chip"><i class="fas fa-plane-arrival"></i> Airport Transfers</span>
+          <span class="chip"><i class="fas fa-briefcase"></i> Corporate Travel</span>
+          <span class="chip"><i class="fas fa-road"></i> Outstation Trips</span>
+          <span class="chip"><i class="fas fa-calendar-alt"></i> Monthly Rentals</span>
+        </div>
+        <div class="hero-cta sr">
+          <a href="fleet.html" class="btn-primary"><i class="fas fa-briefcase"></i> Book Corporate Travel</a>
+          <a href="about.html" class="btn-ghost"><i class="fas fa-arrow-right"></i> Learn More</a>
+        </div>
+        <div class="hero-stats sr">
+          <div><div class="hstat-num">20+</div><div class="hstat-lbl">Cities Covered</div></div>
+          <div><div class="hstat-num">100+</div><div class="hstat-lbl">Premium Cars</div></div>
+          <div><div class="hstat-num">8+</div><div class="hstat-lbl">Years of Excellence</div></div>
+        </div>
+      </div>
+      <div class="hero-visual sr sr-right">
+        <div class="hbadge hbadge-tl">
+          <div class="hbadge-icon blue"><i class="fas fa-shield-alt"></i></div>
+          <div><div>100% Safe</div><div class="sub">Verified Chauffeurs</div></div>
+        </div>
+        <div class="hero-img-plate">
+          <img src="assets/img/hero1.jpg" alt="Premium luxury sedan" loading="eager"/>
+        </div>
+        <div class="hbadge hbadge-br">
+          <div class="hbadge-icon red"><i class="fas fa-star"></i></div>
+          <div><div>4.9 / 5 Rating</div><div class="sub">12,000+ Reviews</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCROLLING FLEET BANNER -->
+<div class="carousel-section">
+  <div class="carousel-inner">
+    <div class="carousel-label">Our Fleet</div>
+    <div class="carousel-track-wrap">
+      <div class="carousel-track" id="bannerTrack">
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Swift Dzire</span></div>
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Maruti Ciaz</span></div>
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Honda City</span></div>
+        <div class="carousel-item"><i class="fas fa-shuttle-van"></i><span>Ertiga</span></div>
+        <div class="carousel-item"><i class="fas fa-shuttle-van"></i><span>Kia Carens</span></div>
+        <div class="carousel-item"><i class="fas fa-truck"></i><span>Innova Crysta</span></div>
+        <div class="carousel-item"><i class="fas fa-bus"></i><span>Tempo 12 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus"></i><span>Tempo 18 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus-alt"></i><span>Urbania 12 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus-alt"></i><span>Urbania 16 Seater</span></div>
+        <!-- duplicate for seamless loop -->
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Swift Dzire</span></div>
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Maruti Ciaz</span></div>
+        <div class="carousel-item"><i class="fas fa-car-side"></i><span>Honda City</span></div>
+        <div class="carousel-item"><i class="fas fa-shuttle-van"></i><span>Ertiga</span></div>
+        <div class="carousel-item"><i class="fas fa-shuttle-van"></i><span>Kia Carens</span></div>
+        <div class="carousel-item"><i class="fas fa-truck"></i><span>Innova Crysta</span></div>
+        <div class="carousel-item"><i class="fas fa-bus"></i><span>Tempo 12 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus"></i><span>Tempo 18 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus-alt"></i><span>Urbania 12 Seater</span></div>
+        <div class="carousel-item"><i class="fas fa-bus-alt"></i><span>Urbania 16 Seater</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section-pad about-bg" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap sr sr-left">
+        <div class="about-dots" aria-hidden="true"></div>
+        <img class="about-img" src="assets/img/abt.jpg" alt="Professional chauffeur service"/>
+        <div class="about-badge">
+          <div class="about-badge-num">8+</div>
+          <div class="about-badge-lbl">Years of<br/>Excellence</div>
+        </div>
+      </div>
+      <div class="about-content sr sr-right">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="section-title">Welcome to<br/>Excellence</h2>
+        <div class="title-bar"></div>
+        <p>Shubham Car Rentals was founded in Chennai, Ashok Nagar, with one clear vision — to make premium, reliable car rental accessible to every business and traveller across India.</p>
+        <p>Today we operate across 20+ cities, serving corporates, growing businesses, and discerning travellers who demand nothing less than the best. Every vehicle is meticulously maintained, every chauffeur professionally trained.</p>
+        <ul class="about-list">
+          <li><i class="fas fa-check"></i> Pan-India network covering 20+ cities</li>
+          <li><i class="fas fa-check"></i> Dedicated corporate account management</li>
+          <li><i class="fas fa-check"></i> GST-compliant billing with monthly invoicing</li>
+          <li><i class="fas fa-check"></i> 24×7 live support with real-time GPS tracking</li>
+          <li><i class="fas fa-check"></i> Background-verified, professionally trained chauffeurs</li>
+          <li><i class="fas fa-check"></i> Sedans, SUVs, Tempo Travellers &amp; Urbania available</li>
+        </ul>
+        <a href="#fleet" class="btn-primary"><i class="fas fa-car"></i> Explore Our Fleet</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="team-strip">
+  <div class="container">
+    <div style="text-align:center;margin-bottom:2rem;" class="sr">
+      <span class="eyebrow">Our Leadership</span>
+      <h2 class="section-title">The Team Behind the Wheel</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+    </div>
+    <div class="team-grid">
+      <div class="team-card sr">
+        <div class="team-icon"><i class="fas fa-user-tie"></i></div>
+        <h3>Mr. L. Thirumal</h3>
+        <div class="team-title">Proprietor</div>
+        <p>Retired Government Employee from Tamil Nadu Civil Supplies Corporation. Brings integrity and structured governance to every operation.</p>
+      </div>
+      <div class="team-card sr">
+        <div class="team-icon"><i class="fas fa-briefcase"></i></div>
+        <h3>Mr. Ashokkumar Thirumal</h3>
+        <div class="team-title">Operations Manager · MBA (Logistics &amp; SCM)</div>
+        <p>15+ years of industry experience in fleet logistics and supply chain management — ensuring every trip runs like clockwork.</p>
+      </div>
+      <div class="team-card sr">
+        <div class="team-icon"><i class="fas fa-headset"></i></div>
+        <h3>Customer Support</h3>
+        <div class="team-title">24 × 7 Live Desk</div>
+        <p>Our dedicated support team resolves every query in real-time — because your journey should never have a pause.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section-pad why-bg" id="services">
+  <div class="container">
+    <div class="why-header sr">
+      <span class="eyebrow">Why Us</span>
+      <h2 class="section-title">Why Choose Shubham</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+      <p class="section-lead">We go beyond standard rentals — delivering a premium, seamless experience from the moment you book to your final destination.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card sr"><div class="why-icon"><i class="fas fa-clock"></i></div><h3>On-Time, Every Time</h3><p>GPS-enabled smart dispatch ensures your chauffeur arrives punctually — rain or shine, city or highway.</p></div>
+      <div class="why-card sr"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Safety Guaranteed</h3><p>Every vehicle undergoes bi-weekly inspection. All chauffeurs are police-verified with defensive driving certification.</p></div>
+      <div class="why-card sr"><div class="why-icon"><i class="fas fa-headset"></i></div><h3>24/7 Live Support</h3><p>A real human answers every call, any time of day. Our team resolves concerns in under 3 minutes, guaranteed.</p></div>
+      <div class="why-card sr"><div class="why-icon"><i class="fas fa-file-invoice-dollar"></i></div><h3>Transparent Billing</h3><p>Zero hidden charges. Clean, GST-compliant invoices with full breakdown — trusted by India's top finance teams.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OBJECTIVES -->
+<section class="section-pad obj-bg">
+  <div class="container">
+    <div class="obj-grid">
+      <div class="sr sr-left">
+        <span class="eyebrow">Our Mission</span>
+        <h2 class="section-title">What Drives<br/>Our Mission</h2>
+        <div class="title-bar"></div>
+        <p style="color:var(--text-muted);font-size:.95rem;line-height:1.85;margin-bottom:1.5rem;">We believe every journey should be effortless and dignified — whether it's a solo airport run or a 100-car corporate deployment.</p>
+        <div class="obj-list">
+          <div class="obj-item"><div class="obj-icon"><i class="fas fa-smile"></i></div><div><h4>Customer Delight</h4><p>Every interaction is an opportunity to exceed expectations and earn lifelong loyalty.</p></div></div>
+          <div class="obj-item"><div class="obj-icon"><i class="fas fa-map-marked-alt"></i></div><div><h4>Nationwide Accessibility</h4><p>Bringing world-class service to every corner of India, from metros to Tier-3 cities.</p></div></div>
+          <div class="obj-item"><div class="obj-icon"><i class="fas fa-leaf"></i></div><div><h4>Sustainable Fleet</h4><p>Transitioning to EVs and hybrids — committed to carbon-neutral operations by 2030.</p></div></div>
+          <div class="obj-item"><div class="obj-icon"><i class="fas fa-microchip"></i></div><div><h4>Technology First</h4><p>AI-powered dispatch, live tracking, and smart invoicing to keep every journey flawless.</p></div></div>
+        </div>
+        <a href="#contact" class="btn-primary"><i class="fas fa-envelope"></i> Get In Touch</a>
+      </div>
+      <div class="obj-img-wrap sr sr-right">
+        <img class="obj-img" src="assets/img/grp.jpg" alt="Luxury car detail"/>
+        <div class="obj-overlay"><h4>Premium Experience, Always</h4><p>From the first click to your final destination — every detail handled.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COVERAGE -->
+<section class="section-pad coverage-bg">
+  <div class="container">
+    <div class="coverage-grid">
+      <div class="sr sr-left">
+  <span class="eyebrow">Our Presence</span>
+  <h2 class="section-title">Where We<br/>Operate</h2>
+  <div class="title-bar"></div>
+  <p style="color:var(--text-muted);font-size:.95rem;line-height:1.85;margin-bottom:.5rem;">With our registered office and multiple garages across Chennai, we have the infrastructure to serve you wherever you are.</p>
+  <div class="garage-list">
+
+    <div class="garage-card">
+      <div class="garage-num">R</div>
+      <div>
+        <h4>Registered Office &amp; Garage 1</h4>
+        <p>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</p>
+      </div>
+    </div>
+
+    <div class="garage-card">
+      <div class="garage-num">2</div>
+      <div>
+        <h4>Garage 2 — Ashok Nagar</h4>
+        <p>No. 1, 32nd Street, 6th Avenue, Ashok Nagar, Chennai – 600 083</p>
+      </div>
+    </div>
+
+    <div class="garage-card">
+      <div class="garage-num">3</div>
+      <div>
+        <h4>Garage 3 — Thiruverkadu</h4>
+        <p>No. 6, Kauveri Street, Lakshmi Nagar, Koladi, Thiruverkadu, Chennai – 600 077</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+      <div class="cities-wrap sr sr-right">
+        <span class="eyebrow">Cities We Serve</span>
+        <h2 class="section-title">20+ Cities<br/>Across India</h2>
+        <div class="title-bar"></div>
+        <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:1.25rem;">Our network spans major metros and growing cities — no destination is too far.</p>
+        <div class="cities-grid">
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Chennai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Bangalore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Mumbai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Delhi</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Hyderabad</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Coimbatore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Madurai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Trichy</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Salem</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Pondicherry</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Vellore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Kochi</span>
+        </div>
+        <p class="cities-more">…and 10+ more cities across every state in India.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET (Manual Carousel) -->
+<section class="section-pad fleet-bg" id="fleet">
+  <div class="container">
+    <div class="fleet-header">
+      <div class="sr">
+        <span class="eyebrow">Our Fleet</span>
+        <h2 class="section-title">Premium Vehicles</h2>
+        <div class="title-bar"></div>
+      </div>
+      <div class="fleet-nav-btns sr">
+        <button class="fleet-btn" id="fleetPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <button class="fleet-btn" id="fleetNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="fleet-track-outer">
+      <div class="fleet-track" id="fleetTrack">
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/seden1.jpeg" alt="Swift Dzire" loading="lazy"/><span class="fleet-pill">Economy</span></div>
+          <div class="fleet-body"><div class="fleet-name">Maruti Swift Dzire</div><div class="fleet-type">Economy Sedan · CNG/Petrol</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>5 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>AC</span><span class="fspec"><i class="fas fa-tag"></i>Best Value</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>1,200<sub>/4hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/ciaz.jpg" alt="Honda City" loading="lazy"/><span class="fleet-pill">Premium Sedan</span></div>
+          <div class="fleet-body"><div class="fleet-name">Honda City / Ciaz</div><div class="fleet-type">Premium Sedan · AC</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>5 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>Climate</span><span class="fspec"><i class="fas fa-gas-pump"></i>Petrol</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>1,600<sub>/4hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/crysta1.jpeg" alt="Toyota Innova" loading="lazy"/><span class="fleet-pill">Premium SUV</span></div>
+          <div class="fleet-body"><div class="fleet-name">Toyota Innova Crysta</div><div class="fleet-type">Premium SUV · Diesel AC</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>7 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>Dual AC</span><span class="fspec"><i class="fas fa-gas-pump"></i>Diesel</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>2,200<sub>/4hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/innovahvp.jpg" alt="Ertiga" loading="lazy"/><span class="fleet-pill">SUV</span></div>
+          <div class="fleet-body"><div class="fleet-name">Ertiga / Kia Carens</div><div class="fleet-type">Family SUV · AC</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>7 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>AC</span><span class="fspec"><i class="fas fa-gas-pump"></i>Petrol/CNG</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>1,800<sub>/4hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/tempo.jpg" alt="Tempo Traveller" loading="lazy"/><span class="fleet-pill">Group Travel</span></div>
+          <div class="fleet-body"><div class="fleet-name">Force Tempo Traveller</div><div class="fleet-type">12 / 18 Seater AC</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>12–18 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>AC</span><span class="fspec"><i class="fas fa-mountain"></i>Outstation</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>5,000<sub>/8hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+        <article class="fleet-card">
+          <div class="fleet-thumb"><img src="assets/img/Force Urbania.jpg" alt="Force Urbania" loading="lazy"/><span class="fleet-pill">Luxury Van</span></div>
+          <div class="fleet-body"><div class="fleet-name">Force Urbania</div><div class="fleet-type">12 / 16 Seater Luxury AC</div><div class="fleet-specs"><span class="fspec"><i class="fas fa-users"></i>12–16 Seats</span><span class="fspec"><i class="fas fa-snowflake"></i>AC</span><span class="fspec"><i class="fas fa-star"></i>Premium</span></div><div class="fleet-footer"><div class="fleet-price"><sup>₹</sup>10,000<sub>/8hrs</sub></div><button class="btn-mini">Book Now</button></div></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTO PHOTO CAROUSEL -->
+<section class="showcase-bg" id="showcase">
+  <div class="container">
+    <div class="showcase-header sr">
+      <span class="eyebrow">Explore the Range</span>
+      <h2 class="section-title">Our Cars in Action</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">From compact economy to spacious group movers — every car is ready, serviced, and waiting for your journey.</p>
+    </div>
+    <div class="auto-carousel-wrap sr">
+      <div class="auto-slides" id="autoSlides">
+        <div class="auto-slide"><img src="assets/img/seden1.jpeg" alt="Maruti Swift Dzire"/><div class="auto-slide-overlay"><h3>Maruti Swift Dzire</h3><p>The perfect everyday workhorse — fuel-efficient, comfortable and always on time.</p><span class="auto-slide-tag"><i class="fas fa-tag"></i> Economy · From ₹1,200 / 4hrs</span></div></div>
+        <div class="auto-slide"><img src="assets/img/ciaz.jpg" alt="Honda City"/><div class="auto-slide-overlay"><h3>Honda City / Ciaz</h3><p>Elevated comfort for business and leisure — the premium sedan that makes an impression.</p><span class="auto-slide-tag"><i class="fas fa-tag"></i> Premium Sedan · From ₹1,600 / 4hrs</span></div></div>
+        <div class="auto-slide"><img src="assets/img/crysta1.jpeg" alt="Innova Crysta"/><div class="auto-slide-overlay"><h3>Toyota Innova Crysta</h3><p>India's most trusted family and corporate SUV — spacious, reliable and powerful.</p><span class="auto-slide-tag"><i class="fas fa-tag"></i> Premium SUV · From ₹2,200 / 4hrs</span></div></div>
+        <div class="auto-slide"><img src="assets/img/tempo.jpg" alt="Tempo Traveller"/><div class="auto-slide-overlay"><h3>Force Tempo Traveller</h3><p>Group travel reimagined — comfortable, AC-cooled and built for outstation journeys.</p><span class="auto-slide-tag"><i class="fas fa-tag"></i> Group Travel · From ₹5,000 / 8hrs</span></div></div>
+        <div class="auto-slide"><img src="assets/img/Force Urbania.jpg" alt="Force Urbania"/><div class="auto-slide-overlay"><h3>Force Urbania</h3><p>Premium van for large groups — luxuriously appointed with superior ride quality.</p><span class="auto-slide-tag"><i class="fas fa-tag"></i> Luxury Van · From ₹10,000 / 8hrs</span></div></div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-ctrl-btn" id="showcasePrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-ctrl-btn" id="showcaseNext"><i class="fas fa-chevron-right"></i></button>
+      </div>
+      <div class="carousel-dots" id="carouselDots">
+        <button class="carousel-dot active" data-index="0"></button>
+        <button class="carousel-dot" data-index="1"></button>
+        <button class="carousel-dot" data-index="2"></button>
+        <button class="carousel-dot" data-index="3"></button>
+        <button class="carousel-dot" data-index="4"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ TARIFF — SIMPLIFIED TEASER ═══════ -->
+<section class="section-pad tariff-bg" id="tariff">
+  <div class="container">
+    <div class="tariff-intro sr">
+      <span class="eyebrow">Pricing</span>
+      <h2 class="section-title">Our Tariff at a Glance</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">Transparent, GST-compliant pricing with zero hidden charges. Starting rates for our most popular vehicle categories.</p>
+    </div>
+
+    <!-- Sedan / SUV starting prices -->
+    <div class="tariff-teaser sr">
+      <div class="tariff-teaser-card">
+        <div class="tariff-teaser-icon"><i class="fas fa-car-side"></i></div>
+        <div class="tariff-teaser-name">Sedan</div>
+        <div class="tariff-teaser-examples">Swift Dzire / Etios</div>
+        <div class="tariff-teaser-price"><sup>₹</sup>1,200</div>
+        <div class="tariff-teaser-from">from · 4 hrs / 40 km</div>
+      </div>
+      <div class="tariff-teaser-card">
+        <div class="tariff-teaser-icon"><i class="fas fa-car"></i></div>
+        <div class="tariff-teaser-name">Premium Sedan</div>
+        <div class="tariff-teaser-examples">Ciaz / Honda City</div>
+        <div class="tariff-teaser-price"><sup>₹</sup>1,600</div>
+        <div class="tariff-teaser-from">from · 4 hrs / 40 km</div>
+      </div>
+      <div class="tariff-teaser-card">
+        <div class="tariff-teaser-icon"><i class="fas fa-truck"></i></div>
+        <div class="tariff-teaser-name">Premium SUV</div>
+        <div class="tariff-teaser-examples">Innova Crysta</div>
+        <div class="tariff-teaser-price"><sup>₹</sup>2,200</div>
+        <div class="tariff-teaser-from">from · 4 hrs / 40 km</div>
+      </div>
+    </div>
+
+    <!-- Larger vehicles -->
+    <div class="tariff-large sr">
+      <div class="tariff-large-card">
+        <div class="tariff-large-icon"><i class="fas fa-bus"></i></div>
+        <div>
+          <div class="tariff-large-name">Force Tempo Traveller</div>
+          <div class="tariff-large-sub">12 &amp; 18 Seater · AC · Group Travel</div>
+          <div class="tariff-large-price"><sup>₹</sup>5,000 <span>from · 8 hrs / 80 km</span></div>
+        </div>
+      </div>
+      <div class="tariff-large-card">
+        <div class="tariff-large-icon"><i class="fas fa-bus-alt"></i></div>
+        <div>
+          <div class="tariff-large-name">Force Urbania</div>
+          <div class="tariff-large-sub">12 &amp; 16 Seater · Luxury AC</div>
+          <div class="tariff-large-price"><sup>₹</sup>10,000 <span>from · 8 hrs / 80 km</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="tariff-cta-banner sr">
+      <div class="tariff-cta-banner-left">
+        <p><i class="fas fa-info-circle"></i><strong>Need the full picture?</strong> Our detailed tariff includes 8-hr rates, outstation packages, extra-km charges, multi-day deals, and corporate contracts.</p>
+      </div>
+      <a href="tariff.html" class="btn-tariff-full">
+        <i class="fas fa-file-invoice-dollar"></i> View Full Tariff
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section-pad testi-bg" id="testimonials">
+  <div class="container">
+    <div class="testi-header sr">
+      <span class="eyebrow">Testimonials</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">Thousands of corporate clients and individual travellers trust Shubham Car Rentals for their most important journeys.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card sr"><div class="testi-stars">★★★★★</div><p class="testi-text">"Booked an Innova Crysta for our board meeting pickup — the chauffeur was early, professional, and the car immaculate."</p><div class="testi-author"><div><div class="testi-name">Rajesh Kumar</div></div></div></div>
+      <div class="testi-card sr"><div class="testi-stars">★★★★★</div><p class="testi-text">"We've relied on Shubham for employee airport transfers for 3 years. Consistency, live tracking, and billing transparency are truly unmatched."</p><div class="testi-author"><div><div class="testi-name">Priya</div></div></div></div>
+      <div class="testi-card sr"><div class="testi-stars">★★★★★</div><p class="testi-text">"Arranged an Innova for our family Munnar trip — the driver knew every route, was friendly, and made the experience truly relaxed. Highly recommend."</p><div class="testi-author"><div><div class="testi-name">Arun</div></div></div></div>
+      <div class="testi-card sr"><div class="testi-stars">★★★★☆</div><p class="testi-text">"Booking on WhatsApp was seamless — confirmed in 10 minutes. Used them for a Delhi client meeting and arrived looking sharp. Will definitely use again."</p><div class="testi-author"><div><div class="testi-name">Sneha </div></div></div></div>
+      <div class="testi-card sr"><div class="testi-stars">★★★★★</div><p class="testi-text">"Our MD's monthly commute has been flawless — always clean, punctual, and professional. The admin team appreciates the GST invoicing too. 10/10."</p><div class="testi-author"><div><div class="testi-name">Vikram </div></div></div></div>
+      <div class="testi-card sr"><div class="testi-stars">★★★★★</div><p class="testi-text">"We hired a Tempo Traveller for our team offsite — spotless vehicle, punctual driver, zero stress. Ashokkumar personally ensured everything was perfect."</p><div class="testi-author"><div><div class="testi-name">Deepak </div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER / CONTACT -->
+<section class="newsletter-section" id="contact">
+  <div class="container">
+    <div class="newsletter-inner sr">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Ready to Book or Need a Quote?</h2>
+      <p>Drop your email and we'll get back with the best options for your route. Or call us 24/7 for instant confirmation.</p>
+      <form class="nl-form" onsubmit="handleNewsletter(event)" novalidate>
+        <input type="email" placeholder="Enter your email address…" required aria-label="Email address"/>
+        <button type="submit">Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS (FABs) — scroll-to-top is now part of this stack -->
+<div class="fabs" aria-label="Quick contact">
+  <!-- Scroll-to-top (hidden until scrolled) -->
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <button class="fab fab-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tip">WhatsApp Us</span>
+  </button>
+  <button class="fab fab-call" aria-label="Call us">
+    <i class="fas fa-phone"></i>
+    <span class="fab-tip">Call Now</span>
+  </button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

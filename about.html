@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>About Us – Shubham Car Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Shubham Car Rentals</div>
+      <div class="nav-logo-tag">Premium Fleet Solutions</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html" class="active">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="fleet.html">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="fleet.html" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="fleet.html" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item"><i class="fas fa-home"></i></a>
+    <a href="about.html" class="bottom-nav-item active"><i class="fas fa-info-circle"></i></a>
+    <a href="services.html" class="bottom-nav-item"><i class="fas fa-gear"></i></a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill"><i class="fas fa-car"></i></div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item"><i class="fas fa-tags"></i></a>
+    <a href="gallery.html" class="bottom-nav-item"><i class="fas fa-image"></i></a>
+    <a href="contact.html" class="bottom-nav-item"><i class="fas fa-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- ═══════ PAGE HERO ═══════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="sr">
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>About Us</span></div>
+        <h1 class="page-hero-title">The Story Behind<br/><em>Shubham</em> Car Rentals</h1>
+        <p class="page-hero-sub">Born in Chennai's Ashok Nagar, built on integrity, and scaled across India — we're the car rental partner that puts your journey first, every single time.</p>
+        <div class="page-hero-stats">
+          <div class="phstat"><div class="phstat-num">8+</div><div class="phstat-lbl">Years of Excellence</div></div>
+          <div class="phstat"><div class="phstat-num">20+</div><div class="phstat-lbl">Cities Covered</div></div>
+          <div class="phstat"><div class="phstat-num">50+</div><div class="phstat-lbl">Corporate Clients</div></div>
+          <div class="phstat"><div class="phstat-num">100+</div><div class="phstat-lbl">Premium Vehicles</div></div>
+        </div>
+      </div>
+      <!-- ONE IMAGE KEPT HERE -->
+      <div class="sr sr-right" style="position:relative;">
+        <div class="page-hero-img-wrap">
+          <img src="assets/img/seden1.jpeg" alt="Professional chauffeur service"/>
+          <div class="page-hero-badge">
+            <div class="page-hero-badge-num">4.9★</div>
+            <div class="page-hero-badge-lbl">Avg. Rating<br/>12K+ Reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ OUR STORY — text-only expanded ═══════ -->
+<section class="section-pad story-bg" id="story">
+  <div class="container">
+    <div class="sr" style="max-width:800px;margin-inline:auto;text-align:center;margin-bottom:3rem;">
+      <span class="eyebrow">Our Story</span>
+      <h2 class="section-title">Welcome to Excellence</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+      <p class="section-lead" style="max-width:680px;margin-inline:auto;">Shubham Car Rentals was founded in Chennai, Ashok Nagar, with one clear vision — to make premium, reliable car rental accessible to every business and traveller across India.</p>
+    </div>
+
+    <!-- Story highlights grid -->
+    <!-- <div class="why-grid sr" style="margin-bottom:3rem;">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-flag"></i></div>
+        <h3>Humble Beginnings</h3>
+        <p>In 2017, Mr. L. Thirumal — a retired Tamil Nadu government employee — started Shubham Car Rentals out of a small garage in Ashok Nagar, Chennai. The initial fleet was modest, but the promise was enormous: on-time arrivals, honest pricing, and vehicles that passengers would be proud to travel in.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>Rapid Growth</h3>
+        <p>Word spread quickly through Chennai's corporate corridors. Within twelve months, Shubham had signed its first major B2B contracts, built a dedicated operations team, and introduced GST-compliant billing that made finance departments breathe easy. What was local was becoming regional, fast.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-globe-asia"></i></div>
+        <h3>Pan-India Reach</h3>
+        <p>Today, Shubham Car Rentals operates across 200+ cities in India — from the metros of Mumbai, Delhi, and Bangalore to Tier-2 hubs like Madurai, Vellore, and Nashik. Every expansion has been driven by client need and backed by the same founding values: reliability, transparency, and dignity on every journey.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-award"></i></div>
+        <h3>Recognised Excellence</h3>
+        <p>Over eight years, Shubham has earned a 4.9-star average rating across 12,000+ verified reviews, maintained 98.6% on-time performance, and been the preferred vendor for Fortune 500 companies, government delegations, premium weddings, and high-profile corporate events across the country.</p>
+      </div>
+    </div> -->
+
+    <!-- Detailed narrative cards -->
+    <div class="highlights-grid sr" style="margin-bottom:0;">
+      <div style="display:flex;flex-direction:column;gap:1.25rem;">
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-handshake"></i></div>
+          <div>
+            <h4>Built on Trust, Not Just Transactions</h4>
+            <p>Every relationship at Shubham begins with transparency. From the first quote to the final invoice, clients receive complete clarity — no surge pricing, no hidden fees, no last-minute surprises. That integrity is why our client retention rate stands above 90%.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-users-cog"></i></div>
+          <div>
+            <h4>Professionally Trained Chauffeur Corps</h4>
+            <p>Every driver in the Shubham fleet is police-verified, defensive-driving certified, and trained in customer hospitality. They don't just drive — they represent the brand. Formal dress code, pre-trip vehicle inspections, and client communication protocols are standard for every assignment.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <div>
+            <h4>Corporate-Ready Billing Infrastructure</h4>
+            <p>Shubham's billing system is purpose-built for enterprise clients. Consolidated monthly invoicing, GST-compliant documentation, cost-centre tagging, and dedicated account managers make it easy for finance teams to manage travel spend with full auditability.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-satellite-dish"></i></div>
+          <div>
+            <h4>Real-Time GPS Tracking</h4>
+            <p>Every Shubham vehicle is equipped with live GPS tracking. Clients can monitor their ride's location in real time via WhatsApp updates or our operations dashboard. This isn't just convenience — it's accountability built into every kilometre driven.</p>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.25rem;">
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-car-side"></i></div>
+          <div>
+            <h4>A Fleet for Every Occasion</h4>
+            <p>From compact sedans for solo executive travel to 17-seat Urbania vans for corporate offsites, Shubham's fleet covers the full spectrum. Every vehicle is less than three years old, meticulously maintained with bi-weekly servicing, and detailed before every trip.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-headset"></i></div>
+          <div>
+            <h4>24 × 7 Live Support — No Bots, Ever</h4>
+            <p>When you call Shubham at 2 AM because a flight got cancelled, a real human answers — not an IVR maze. Our dedicated night-shift operations team handles last-minute changes, emergency bookings, and client escalations with the same care as peak-hour requests.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-leaf"></i></div>
+          <div>
+            <h4>Commitment to Sustainable Mobility</h4>
+            <p>Shubham has begun transitioning its fleet to hybrid and electric vehicles, targeting carbon-neutral operations by 2030. The company has also partnered with tree-planting NGOs in Tamil Nadu to offset the carbon footprint of every kilometre driven in the current fleet.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-icon"><i class="fas fa-shield-virus"></i></div>
+          <div>
+            <h4>Hygiene &amp; Safety Standards</h4>
+            <p>Post-pandemic, Shubham elevated its hygiene protocols permanently. Every vehicle is deep-cleaned with EPA-grade disinfectant between trips. Sanitiser dispensers, masked drivers on request, and air-purifier-equipped cabins are standard across the premium fleet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ STATS STRIP ═══════ -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="stats-strip-inner">
+      <div class="stat-item"><div class="stat-num">8+</div><div class="stat-lbl">Years in Operation</div></div>
+      <div class="stat-item"><div class="stat-num">100+</div><div class="stat-lbl">Premium Vehicles</div></div>
+      <div class="stat-item"><div class="stat-num">20+</div><div class="stat-lbl">Cities Covered</div></div>
+      <div class="stat-item"><div class="stat-num">50+</div><div class="stat-lbl">Corporate Clients</div></div>
+      <div class="stat-item"><div class="stat-num">98.6%</div><div class="stat-lbl">On-Time Rate</div></div>
+      <div class="stat-item"><div class="stat-num">4.9★</div><div class="stat-lbl">Average Rating</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ CORE VALUES — expanded ═══════ -->
+<section class="section-pad values-bg">
+  <div class="container">
+    <div class="values-header sr">
+      <span class="eyebrow">Our Values</span>
+      <h2 class="section-title">What We Stand For</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">Our values aren't just words — they're the principles baked into every booking, every chauffeur assignment, and every invoice we send.</p>
+    </div>
+    <div class="values-grid" style="margin-bottom:2rem;">
+      <div class="value-card sr">
+        <div class="value-icon"><i class="fas fa-clock"></i></div>
+        <h3>Punctuality</h3>
+        <p>Time is the one resource you can't recover. Our GPS-enabled dispatch ensures your chauffeur is always ready before you are. We maintain a 98.6% on-time arrival record — not by luck, but by obsessive planning, traffic prediction, and 30-minute pre-departure vehicle checks.</p>
+      </div>
+      <div class="value-card sr">
+        <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Safety First</h3>
+        <p>Every vehicle undergoes bi-weekly inspection and annual FitnessCheck certification. Every chauffeur is police-verified, holds a commercial driving licence, and carries defensive driving certification renewed every two years. Safety is non-negotiable at Shubham — it's structural.</p>
+      </div>
+      <div class="value-card sr">
+        <div class="value-icon"><i class="fas fa-handshake"></i></div>
+        <h3>Integrity</h3>
+        <p>Transparent pricing, zero hidden charges, and clean GST-compliant invoices — trusted by India's most demanding finance teams. The rate you're quoted is the rate on your invoice, always. No weekend surcharges buried in fine print. No fuel premium surprises. Just honest business.</p>
+      </div>
+      <div class="value-card sr">
+        <div class="value-icon"><i class="fas fa-heart"></i></div>
+        <h3>Customer Delight</h3>
+        <p>We measure success not by trips completed, but by smiles earned. Your experience is the only metric that matters to us. From personalised vehicle preferences saved to your profile, to complimentary water bottles and phone charging cables in every ride — the details make the difference.</p>
+      </div>
+    </div>
+    <!-- Extra value row -->
+    <div class="values-grid sr">
+      <div class="value-card">
+        <div class="value-icon"><i class="fas fa-microchip"></i></div>
+        <h3>Technology Driven</h3>
+        <p>AI-powered dispatch algorithms, real-time GPS tracking, automated trip logs, and digital invoicing mean your operations run smoothly without manual follow-ups. Our tech stack is constantly evolving so your experience keeps improving.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i class="fas fa-leaf"></i></div>
+        <h3>Sustainability</h3>
+        <p>Shubham is actively transitioning to EVs and hybrids. Carbon offsetting via NGO partnerships is applied to our current ICE fleet. Our goal is verified carbon-neutral operations by 2030, without compromising a single kilometre of service quality.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i class="fas fa-hands-helping"></i></div>
+        <h3>Community Roots</h3>
+        <p>We hire locally, train locally, and invest locally. Over 80% of our chauffeur corps is recruited from Tamil Nadu, with free professional training provided to candidates from economically weaker sections — giving back to the community that built us.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-icon"><i class="fas fa-medal"></i></div>
+        <h3>Consistency</h3>
+        <p>Whether it's your first ride or your five-hundredth, the standard never slips. Every trip follows the same pre-departure checklist, the same driver briefing, and the same post-trip client feedback cycle — quality you can set your watch to.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ OUR JOURNEY / TIMELINE — expanded ═══════ -->
+<section class="section-pad journey-bg">
+  <div class="container">
+    <div class="journey-header sr">
+      <span class="eyebrow">Our Journey</span>
+      <h2 class="section-title">Milestones That Define Us</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead" style="margin-inline:auto;">From a single garage in Ashok Nagar to a pan-India network — here's how we grew, year by year, milestone by milestone.</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item sr">
+        <div class="tl-content tl-left">
+          <h4>Founded in Ashok Nagar, Chennai</h4>
+          <p>Mr. L. Thirumal, fresh from three decades of government service, launched Shubham Car Rentals with 4 vehicles and a handwritten rate card. The founding promise was simple: never be late, never overcharge, and always send a clean car. That promise has never been broken.</p>
+        </div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2017</div></div>
+        <div class="tl-right"></div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-right"></div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2018</div></div>
+        <div class="tl-content tl-left">
+          <h4>First Corporate Accounts &amp; GST Rollout</h4>
+          <p>India's GST regime launched, and Shubham was among the first small car-rental firms in Chennai to become fully GST-compliant with monthly consolidated billing. This decision opened doors to three major IT parks and our first 50-vehicle contract with a multinational consultancy.</p>
+        </div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-content tl-left">
+          <h4>Operations Manager Joins — Logistics MBA Leads Growth</h4>
+          <p>Mr. Ashokkumar Thirumal, armed with an MBA in Logistics &amp; Supply Chain Management and 15 years of industry experience, joined as Operations Manager. He rebuilt dispatch processes from scratch, introduced GPS tracking, and launched the 24×7 support desk — transforming Shubham from local operator to professional fleet company.</p>
+        </div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2019</div></div>
+        <div class="tl-right"></div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-right"></div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2020</div></div>
+        <div class="tl-content tl-left">
+          <h4>Pandemic Pivot — Safety Protocols Elevated</h4>
+          <p>While many operators paused, Shubham pivoted — becoming one of the first in South India to introduce certified sanitisation protocols, driver PPE kits, and contactless billing. Essential services clients — healthcare, logistics, pharma — kept us operational and strengthened relationships that lasted well beyond the lockdowns.</p>
+        </div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-content tl-left">
+          <h4>South India Expansion: 5 States, 20+ Cities</h4>
+          <p>2021 saw Shubham's most aggressive geographic expansion — Bangalore, Hyderabad, Coimbatore, Kochi, Madurai, and 35+ additional cities onboarded within 18 months. A second garage was opened in Thiruverkadu, Chennai, to support the growing fleet with dedicated maintenance bays.</p>
+        </div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2021</div></div>
+        <div class="tl-right"></div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-right"></div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2022</div></div>
+        <div class="tl-content tl-left">
+          <h4>Group Travel Fleet: Tempo Travellers &amp; Urbania</h4>
+          <p>Corporate offsites, weddings, pilgrimages, and school trips demanded more than sedans. Shubham introduced Force Tempo Travellers (12–17 seats) and the luxurious Force Urbania van — transforming group travel in South India with chauffeur-driven comfort previously reserved for charter buses.</p>
+        </div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-content tl-left">
+          <h4>North India Network Launch</h4>
+          <p>Partner agreements with verified operators in Delhi NCR, Mumbai, Pune, Ahmedabad, and Jaipur brought Shubham's service quality to North India for the first time. Corporate clients with multi-city operations could now manage all travel through a single Shubham account manager and one consolidated invoice.</p>
+        </div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2023</div></div>
+        <div class="tl-right"></div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-right"></div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2024</div></div>
+        <div class="tl-content tl-left">
+          <h4>EV Pilot Programme &amp; Sustainability Roadmap</h4>
+          <p>Shubham launched its first EV pilot with 25 Tata Nexon EVs deployed for airport transfers in Chennai and Bangalore. A formal sustainability roadmap was published committing to 30% electric fleet by 2027 and full carbon neutrality by 2030, backed by third-party auditing.</p>
+        </div>
+      </div>
+      <div class="tl-item sr">
+        <div class="tl-content tl-left">
+          <h4>Pan-India: 20+ Cities, 200+ Corporate Clients</h4>
+          <p>In 2025, Shubham crossed the milestone of 20+ cities, 100+ premium vehicles, and 50+ satisfied corporate clients nationwide. With a 4.9-star average rating across 500+ reviews and a 98.6% on-time performance record, the brand stands as one of India's most trusted names in managed car rental.</p>
+        </div>
+        <div class="tl-center tl-mid"><div class="tl-dot">2025</div></div>
+        <div class="tl-right"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ LEADERSHIP — expanded ═══════ -->
+<section class="section-pad team-bg">
+  <div class="container">
+    <div class="team-header sr" style="text-align:center;margin-bottom:3rem;">
+      <span class="eyebrow">Our Leadership</span>
+      <h2 class="section-title">The Team Behind the Wheel</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+      <p class="section-lead" style="margin-inline:auto;">Every great journey needs a great crew. Meet the people who make Shubham what it is — and the philosophy they bring to every decision.</p>
+    </div>
+
+    <!-- Leader cards — extended detail -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:2.5rem;">
+      <div class="plan-card sr" style="display:flex;flex-direction:column;gap:1rem;">
+        <div class="plan-icon"><i class="fas fa-user-tie"></i></div>
+        <div>
+          <div class="plan-name">Mr. L. Thirumal</div>
+          <div class="plan-tagline">Proprietor &amp; Founder</div>
+        </div>
+        <p style="font-size:.88rem;color:var(--text-muted);line-height:1.8;">A retired government officer from the Tamil Nadu Civil Supplies Corporation, Mr. Thirumal spent 30 years in public service before channelling that discipline into Shubham. His background instilled a deep respect for accountability, fair dealing, and the dignity of service — principles that remain the backbone of every Shubham operation.</p>
+        <p style="font-size:.88rem;color:var(--text-muted);line-height:1.8;">He personally reviews client feedback each week and meets with the driver corps monthly. His belief: "A driver is not just an employee — they are the face of our promise to every client." Under his watch, zero tolerance for dishonesty or unsafe behaviour has never wavered.</p>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> 30+ years in Tamil Nadu public administration</li>
+          <li><i class="fas fa-check-circle"></i> Founded Shubham with 4 vehicles in 2017</li>
+          <li><i class="fas fa-check-circle"></i> Personal champion of driver welfare programmes</li>
+          <li><i class="fas fa-check-circle"></i> Oversees all client relationship decisions</li>
+        </ul>
+      </div>
+      <div class="plan-card popular sr" style="display:flex;flex-direction:column;gap:1rem;">
+        <div class="plan-popular-badge">Operations Lead</div>
+        <div class="plan-icon"><i class="fas fa-briefcase"></i></div>
+        <div>
+          <div class="plan-name">Mr. Ashokkumar Thirumal</div>
+          <div class="plan-tagline">Operations Manager · MBA (Logistics &amp; SCM)</div>
+        </div>
+        <p style="font-size:.88rem;color:var(--text-muted);line-height:1.8;">Armed with an MBA in Logistics &amp; Supply Chain Management and 15+ years of hands-on experience in fleet operations, Ashokkumar is the operational intelligence behind Shubham's scale. He redesigned the company's dispatch system, introduced predictive vehicle maintenance scheduling, and built the partner network that powers Shubham's presence in 20+ cities.</p>
+        <p style="font-size:.88rem;color:var(--text-muted);line-height:1.8;">His philosophy is rooted in data — every route, every turnaround time, every fuel cost is tracked, analysed, and optimised. He also leads Shubham's technology roadmap, overseeing the GPS tracking integration, automated billing platform, and the ongoing EV transition programme.</p>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> MBA in Logistics &amp; Supply Chain Management</li>
+          <li><i class="fas fa-check-circle"></i> 15+ years in fleet &amp; logistics industry</li>
+          <li><i class="fas fa-check-circle"></i> Architect of Shubham's 20+ city partner network</li>
+          <li><i class="fas fa-check-circle"></i> Leading EV transition &amp; tech roadmap</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Support team detail -->
+    <div class="team-grid sr">
+      <div class="team-card">
+        <div class="team-icon"><i class="fas fa-headset"></i></div>
+        <h3>24 × 7 Customer Support</h3>
+        <div class="team-title">Live Operations Desk</div>
+        <p>No bots, no voicemail, no queues. Shubham's dedicated support team operates in three shifts to ensure a trained human being answers every call, every hour. Escalation protocols guarantee that any issue raised reaches a decision-maker within 15 minutes, day or night.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-icon"><i class="fas fa-tools"></i></div>
+        <h3>Fleet Maintenance Team</h3>
+        <div class="team-title">Certified Automotive Technicians</div>
+        <p>Our in-house garage in Ashok Nagar and Thiruverkadu are staffed by certified automotive technicians who perform bi-weekly preventive maintenance on every vehicle. Engine health, tyre pressure, brake performance, AC efficiency — nothing leaves the garage without a signed checklist.</p>
+      </div>
+      <div class="team-card">
+        <div class="team-icon"><i class="fas fa-user-shield"></i></div>
+        <h3>Chauffeur Training Division</h3>
+        <div class="team-title">Induction &amp; Continuous Learning</div>
+        <p>Every new driver undergoes a 5-day induction covering defensive driving, route navigation, customer communication, and emergency protocols. Refresher training is mandatory every six months. Our top-rated chauffeurs are recognised with the Shubham Star Driver award each quarter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ MISSION & OBJECTIVES — expanded, no image ═══════ -->
+<section class="section-pad mission-bg">
+  <div class="container">
+    <div class="sr" style="text-align:center;max-width:680px;margin-inline:auto;margin-bottom:3rem;">
+      <span class="eyebrow">Our Mission</span>
+      <h2 class="section-title">What Drives Our Mission</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+      <p class="section-lead" style="max-width:600px;margin-inline:auto;">We believe every journey should be effortless and dignified — whether it's a solo airport run or a 100-car corporate deployment across three cities simultaneously.</p>
+    </div>
+
+    <!-- 4-col objective cards -->
+    <div class="how-steps sr" style="margin-bottom:2.5rem;">
+      <div class="how-step">
+        <div class="how-num"><i class="fas fa-smile"></i></div>
+        <h3>Customer Delight</h3>
+        <p>Every interaction is an opportunity to exceed expectations. We don't aim for satisfaction — we aim for the kind of experience our clients call their colleagues about. Repeat bookings and referrals are our primary marketing channel, and that says everything.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num"><i class="fas fa-map-marked-alt"></i></div>
+        <h3>Nationwide Accessibility</h3>
+        <p>World-class service should not be confined to metro cities. Shubham's expansion into Tier-2 and Tier-3 cities ensures that a pharma rep in Vellore or a construction manager in Nashik gets the same quality vehicle and support as a CXO in Mumbai.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num"><i class="fas fa-leaf"></i></div>
+        <h3>Sustainable Mobility</h3>
+        <p>The transport industry has a significant carbon footprint, and Shubham is committed to reducing its share. Our EV pilot, hybrid procurement policy, and carbon-offset partnerships represent a long-term commitment that goes beyond marketing — it's in our investment planning.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num"><i class="fas fa-microchip"></i></div>
+        <h3>Technology First</h3>
+        <p>AI-powered dispatch, live GPS tracking, smart invoicing, and predictive vehicle maintenance are not optional extras — they are core infrastructure. Shubham invests 12% of annual revenue into technology upgrades, ensuring clients always benefit from the best available tools.</p>
+      </div>
+    </div>
+
+    <!-- Mission detail notes -->
+    <div class="notes-grid sr">
+      <div class="note-card">
+        <div class="note-icon"><i class="fas fa-building"></i></div>
+        <div>
+          <h4>For Corporate India</h4>
+          <p>Shubham's corporate mission is to become the default travel management partner for India Inc. — offering a single point of contact for every employee's ground transport need, from daily commute to international airport pickup. Consolidated billing, dedicated account managers, and SLA-backed performance make this a reality for 10,000+ companies already.</p>
+        </div>
+      </div>
+      <div class="note-card">
+        <div class="note-icon"><i class="fas fa-plane-arrival"></i></div>
+        <div>
+          <h4>For Travellers</h4>
+          <p>For individual travellers — business or leisure — Shubham's mission is frictionless movement. Book in 60 seconds via WhatsApp, receive a driver bio and live tracker link, arrive to a clean car and a professional welcome. No guesswork, no anxiety, no compromise on comfort regardless of the distance.</p>
+        </div>
+      </div>
+      <div class="note-card">
+        <div class="note-icon"><i class="fas fa-users"></i></div>
+        <div>
+          <h4>For Our People</h4>
+          <p>Shubham's mission extends inward. Drivers receive above-market wages, accident insurance, performance bonuses, and free skill-upgrade training. Office staff are offered flexible hours and a clear growth path. We believe a team that feels valued delivers value — and our client retention numbers prove it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem;" class="sr">
+      <a href="contact.html" class="btn-primary" style="margin-right:.75rem;"><i class="fas fa-envelope"></i> Get In Touch</a>
+      <a href="fleet.html" class="btn-ghost"><i class="fas fa-car"></i> Explore Fleet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ WHY CHOOSE US — expanded ═══════ -->
+<section class="section-pad why-bg">
+  <div class="container">
+    <div class="why-header sr">
+      <span class="eyebrow">Why Shubham</span>
+      <h2 class="section-title">Why 50+ Clients Choose Us</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">There are dozens of car rental options in India. Here's why the most discerning clients — from Fortune 500 CHROs to high-profile wedding planners — consistently choose Shubham.</p>
+    </div>
+    <div class="why-grid sr">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-concierge-bell"></i></div>
+        <h3>White-Glove Service</h3>
+        <p>Our premium segment chauffeurs are trained to hotel-concierge standards — door-to-door luggage assistance, silent driving mode, temperature preferences, preferred routes, and in-car preferences remembered across bookings. It's not a ride; it's a curated experience.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-rupee-sign"></i></div>
+        <h3>No Hidden Costs</h3>
+        <p>The rate you're quoted includes driver allowance, toll reimbursement structure, and night charges — clearly broken down before you confirm. We've never sent a client an unexpected invoice. That record has held for eight years and we intend to keep it indefinitely.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-network-wired"></i></div>
+        <h3>Single Vendor, 20+ Cities</h3>
+        <p>Managing ground transport across multiple cities through multiple vendors is a procurement nightmare. Shubham consolidates everything — one contract, one invoice, one account manager — for a business traveller's requirements from Kanyakumari to Kashmir.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-history"></i></div>
+        <h3>Round-the-Clock Availability</h3>
+        <p>Flights land at 3 AM. Meetings get scheduled on Sunday evenings. Shubham's fleet, dispatch system, and support team operate without downtime. If you need a vehicle, we have one — regardless of the hour, day, or notice given.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ COVERAGE — expanded ═══════ -->
+<section class="section-pad coverage-strip">
+  <div class="container">
+    <div class="sr" style="text-align:center;max-width:680px;margin-inline:auto;margin-bottom:3rem;">
+      <span class="eyebrow">Our Presence</span>
+      <h2 class="section-title">Where We Operate</h2>
+      <div class="title-bar" style="margin-inline:auto;"></div>
+      <p class="section-lead" style="max-width:600px;margin-inline:auto;">With two fully equipped garages in Chennai and a verified partner network spanning 20+ cities, Shubham has the infrastructure to serve you wherever India takes you.</p>
+    </div>
+
+    <div class="coverage-inner sr" style="margin-bottom:3rem;">
+      <!-- Garages -->
+<div>
+  <span class="eyebrow">Our Garages</span>
+  <h3 class="section-title" style="font-size:1.6rem;">Operating Bases</h3>
+  <div class="title-bar"></div>
+  <div class="garage-list">
+
+    <div class="garage-card">
+      <div class="garage-num">R</div>
+      <div>
+        <h4>Registered Office &amp; Garage 1 — Mannivakkam</h4>
+        <p>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</p>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-top:.4rem;">Main operations hub, client meetings, vehicle inspection bay, accounts &amp; billing team.</p>
+      </div>
+    </div>
+
+    <div class="garage-card">
+      <div class="garage-num">2</div>
+      <div>
+        <h4>Garage 2 — Ashok Nagar</h4>
+        <p>No. 1, 32nd Street, 6th Avenue, Ashok Nagar, Chennai – 600 083</p>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-top:.4rem;">West Chennai operations hub — T. Nagar, Vadapalani, Kodambakkam coverage.</p>
+      </div>
+    </div>
+
+    <div class="garage-card">
+      <div class="garage-num">3</div>
+      <div>
+        <h4>Garage 3 — Thiruverkadu</h4>
+        <p>No. 6, Kauveri Street, Lakshmi Nagar, Koladi, Thiruverkadu, Chennai – 600 077</p>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-top:.4rem;">Overflow fleet maintenance, driver staging, group vehicle storage (Tempo Travellers &amp; Urbania).</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+      <!-- Cities -->
+      <div>
+        <span class="eyebrow">Cities We Serve</span>
+        <h3 class="section-title" style="font-size:1.6rem;">20+ Cities Across India</h3>
+        <div class="title-bar"></div>
+        <p style="color:var(--text-muted);font-size:.88rem;margin-bottom:1.25rem;">Our network spans every major metro and hundreds of growing cities. No destination is too far — and in every city, the same Shubham standard applies.</p>
+        <div class="cities-grid">
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Chennai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Bangalore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Mumbai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Delhi NCR</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Hyderabad</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Coimbatore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Madurai</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Trichy</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Salem</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Pondicherry</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Vellore</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Kochi</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Pune</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Ahmedabad</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Jaipur</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Nashik</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Vizag</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Tirupati</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Ooty</span>
+          <span class="city-chip"><i class="fas fa-map-marker-alt"></i>Mysuru</span>
+        </div>
+        <p class="cities-more">…and 10+ more cities across every state in India. <a href="contact.html" style="color:var(--blue);font-style:normal;font-weight:600;">Ask us about your city →</a></p>
+      </div>
+    </div>
+
+    <!-- Service capabilities strip -->
+    <div class="sr">
+      <span class="eyebrow" style="margin-bottom:1.25rem;display:flex;justify-content:center;">What We Deploy Pan-India</span>
+      <div class="fleet-types-grid">
+        <div class="fleet-type-card">
+          <div class="fleet-type-icon"><i class="fas fa-car"></i></div>
+          <div class="fleet-type-name">Compact Sedans</div>
+          <div class="fleet-type-ex">Swift Dzire, Amaze — Solo &amp; duo executive travel</div>
+        </div>
+        <div class="fleet-type-card">
+          <div class="fleet-type-icon"><i class="fas fa-car-side"></i></div>
+          <div class="fleet-type-name">Premium Sedans</div>
+          <div class="fleet-type-ex">Honda City, Ciaz — C-suite &amp; VIP transfers</div>
+        </div>
+        <div class="fleet-type-card">
+          <div class="fleet-type-icon"><i class="fas fa-truck-moving"></i></div>
+          <div class="fleet-type-name">SUVs</div>
+          <div class="fleet-type-ex">Innova, Ertiga — Family &amp; outstation comfort</div>
+        </div>
+        <div class="fleet-type-card">
+          <div class="fleet-type-icon"><i class="fas fa-bus-alt"></i></div>
+          <div class="fleet-type-name">Tempo Travellers</div>
+          <div class="fleet-type-ex">Force 12–17 seat — Corporate offsites &amp; groups</div>
+        </div>
+        <div class="fleet-type-card">
+          <div class="fleet-type-icon"><i class="fas fa-shuttle-van"></i></div>
+          <div class="fleet-type-name">Urbania Van</div>
+          <div class="fleet-type-ex">Force Urbania — Luxury group travel</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ TESTIMONIALS ═══════ -->
+<section class="section-pad testi-bg">
+  <div class="container">
+    <div class="testi-header sr">
+      <span class="eyebrow">Client Stories</span>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">Over 100 verified reviews, a 4.9-star average, and thousands of stories. Here are a few that capture what Shubham means to the people we serve.</p>
+    </div>
+    <div class="testi-grid sr">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"We've been using Shubham for all our Chennai branch executive travel for three years. The billing team is phenomenal — consolidated GST invoices every month, zero discrepancies. The cars are always spotless and drivers always early. In corporate travel, that reliability is gold."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--gradient-blue);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;font-weight:700;flex-shrink:0;">R</div>
+          <div><div class="testi-name">Ramakrishnan V.</div><div class="testi-role">Travel Manager, IT Multinational, Chennai</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"We hired two Urbania vans for our company's annual offsite from Chennai to Pondicherry. The vehicles were immaculate, the drivers were professional, and Ashokkumar personally called to confirm timings the night before. That attention to detail is rare and deeply appreciated."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--gradient-blue);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;font-weight:700;flex-shrink:0;">P</div>
+          <div><div class="testi-name">Priya Sundaram</div><div class="testi-role">HR Director, Pharma Company, Chennai</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our flight landed at 2 AM and our connecting driver was waiting without a single complaint, holding a printed name board. When I called the next morning to say thank you, the support team already knew about the arrival and had filed the trip log. This is what professionalism looks like."</p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--gradient-blue);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem;font-weight:700;flex-shrink:0;">A</div>
+          <div><div class="testi-name">Arjun Mehta</div><div class="testi-role">Senior Consultant, Bangalore</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner sr">
+      <span class="eyebrow">Let's Work Together</span>
+      <h2>Ready to Experience the Shubham Difference?</h2>
+      <p>Whether you need a single airport pickup or a 100-car corporate fleet deployment across multiple cities — we have the vehicles, the team, and the commitment to make every kilometre exceptional.</p>
+      <div class="cta-btns">
+        <a href="fleet.html" class="btn-white"><i class="fas fa-car"></i> Book a Car</a>
+        <a href="contact.html" class="btn-outline-white"><i class="fas fa-envelope"></i> Get a Quote</a>
+        <a href="tariff.html" class="btn-outline-white"><i class="fas fa-tags"></i> View Tariff</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fabs">
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <button class="fab fab-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tip">WhatsApp Us</span>
+  </button>
+  <button class="fab fab-call" aria-label="Call us">
+    <i class="fas fa-phone"></i>
+    <span class="fab-tip">Call Now</span>
+  </button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

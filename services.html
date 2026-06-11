@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Services – Shubham Car Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link rel="stylesheet" href="assets/css/style.css" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Shubham Car Rentals</div>
+      <div class="nav-logo-tag">Premium Fleet Solutions</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="fleet.html">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="fleet.html" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="fleet.html" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item"><i class="fas fa-home"></i></a>
+    <a href="about.html" class="bottom-nav-item"><i class="fas fa-info-circle"></i></a>
+    <a href="services.html" class="bottom-nav-item active"><i class="fas fa-gear"></i></a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill"><i class="fas fa-car"></i></div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item"><i class="fas fa-tags"></i></a>
+    <a href="gallery.html" class="bottom-nav-item"><i class="fas fa-image"></i></a>
+    <a href="contact.html" class="bottom-nav-item"><i class="fas fa-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- ═══════ PAGE HERO ═══════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="sr">
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Services</span></div>
+        <h1 class="page-hero-title">Everything You Need<br/>for a <em>Perfect</em> Journey</h1>
+        <p class="page-hero-sub">From solo airport runs to large-scale corporate fleet deployments — we offer a complete suite of premium car rental services across 20+ cities in India.</p>
+        <div class="page-hero-stats">
+          <div class="phstat"><div class="phstat-num">7+</div><div class="phstat-lbl">Service Categories</div></div>
+          <div class="phstat"><div class="phstat-num">24/7</div><div class="phstat-lbl">Live Support</div></div>
+          <div class="phstat"><div class="phstat-num">20+</div><div class="phstat-lbl">Cities Covered</div></div>
+        </div>
+      </div>
+      <div class="sr sr-right" style="position:relative;">
+        <div class="page-hero-img-wrap">
+          <img src="assets/img/tempo.jpg" alt="Premium car service"/>
+          <div class="page-hero-badge">
+            <div class="page-hero-badge-num">4.9★</div>
+            <div class="page-hero-badge-lbl">Avg. Rating<br/>12K+ Reviews</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SERVICES GRID ═══════ -->
+<section class="section-pad services-bg" id="services">
+  <div class="container">
+    <div class="services-header sr">
+      <span class="eyebrow">What We Offer</span>
+      <h2 class="section-title">Our Services</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead">Whether you're a solo traveller, a family, or a Fortune 500 company — we have a service designed precisely for your journey.</p>
+    </div>
+    <div class="services-grid">
+
+      <!-- Airport Transfers -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/airport.jpg" alt="Airport Transfer" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Most Popular</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-plane-arrival"></i></div>
+          <div class="service-name">Airport Transfers</div>
+          <p class="service-desc">Seamless, punctual pickups and drop-offs at all major Indian airports. Your driver tracks your flight live — delays are never your problem.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Live flight tracking</li>
+            <li><i class="fas fa-check"></i>Meet &amp; greet with name board</li>
+            <li><i class="fas fa-check"></i>All major airports covered</li>
+            <li><i class="fas fa-check"></i>Fixed, transparent pricing</li>
+          </ul>
+          <a href="fleet.html" class="service-cta"><i class="fas fa-arrow-right"></i> Book Transfer</a>
+        </div>
+      </div>
+
+      <!-- Corporate Travel -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/corporate.jpg" alt="Corporate Travel" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Corporate</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="service-name">Corporate Travel</div>
+          <p class="service-desc">Dedicated fleet management for businesses of all sizes. Monthly billing, GST-compliant invoices, and a dedicated account manager — built for demanding finance teams.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Dedicated account manager</li>
+            <li><i class="fas fa-check"></i>GST-compliant monthly billing</li>
+            <li><i class="fas fa-check"></i>Multi-city deployments</li>
+            <li><i class="fas fa-check"></i>Employee transport &amp; exec pickups</li>
+          </ul>
+          <a href="contact.html" class="service-cta"><i class="fas fa-arrow-right"></i> Get Corporate Quote</a>
+        </div>
+      </div>
+
+      <!-- Outstation Trips -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/ourstation.jpg" alt="Outstation Trips" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Outstation</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-road"></i></div>
+          <div class="service-name">Outstation Trips</div>
+          <p class="service-desc">One-way or round-trip journeys between cities — at flat, all-inclusive fares. Our highway-trained drivers know every route, shortcut, and rest stop.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>One-way &amp; round-trip options</li>
+            <li><i class="fas fa-check"></i>Highway-trained, verified drivers</li>
+            <li><i class="fas fa-check"></i>All-inclusive per-km pricing</li>
+            <li><i class="fas fa-check"></i>Multi-city tour itineraries</li>
+          </ul>
+          <a href="fleet.html" class="service-cta"><i class="fas fa-arrow-right"></i> Plan Outstation</a>
+        </div>
+      </div>
+
+      <!-- Monthly Rentals -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/Rentals.jpg" alt="Monthly Rentals" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Best Value</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-calendar-alt"></i></div>
+          <div class="service-name">Monthly Rentals</div>
+          <p class="service-desc">Consistent daily travel for executives, expats, and businesses — at discounted monthly rates. Enjoy a dedicated car and driver, always available when you are.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Dedicated car + driver combo</li>
+            <li><i class="fas fa-check"></i>Discounted monthly packages</li>
+            <li><i class="fas fa-check"></i>Flexible daily hour limits</li>
+            <li><i class="fas fa-check"></i>Easy contract renewal</li>
+          </ul>
+          <a href="contact.html" class="service-cta"><i class="fas fa-arrow-right"></i> Enquire Monthly</a>
+        </div>
+      </div>
+
+      <!-- Wedding Cars -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/mrge.jpg" alt="Wedding Cars" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Celebrations</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-heart"></i></div>
+          <div class="service-name">Wedding &amp; Events</div>
+          <p class="service-desc">Make your special day unforgettable with our decorated, premium bridal cars and guest transport. Coordinated logistics so every guest arrives in style, on time.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Decorated bridal cars available</li>
+            <li><i class="fas fa-check"></i>Guest shuttle coordination</li>
+            <li><i class="fas fa-check"></i>Multi-vehicle fleet packages</li>
+            <li><i class="fas fa-check"></i>Dedicated event coordinator</li>
+          </ul>
+          <a href="contact.html" class="service-cta"><i class="fas fa-arrow-right"></i> Plan Wedding Fleet</a>
+        </div>
+      </div>
+
+      <!-- Group Travel -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/group.jpg" alt="Group Travel" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Group</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-users"></i></div>
+          <div class="service-name">Group Travel</div>
+          <p class="service-desc">Force Tempo Travellers and Urbania vans for team offsites, family holidays, school trips, and pilgrimage groups — spacious, AC-cooled and road-ready.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>12 to 18+ seater vans</li>
+            <li><i class="fas fa-check"></i>Tempo Traveller &amp; Urbania options</li>
+            <li><i class="fas fa-check"></i>Luggage space &amp; AC comfort</li>
+            <li><i class="fas fa-check"></i>Ideal for offsites &amp; pilgrimages</li>
+          </ul>
+          <a href="fleet.html" class="service-cta"><i class="fas fa-arrow-right"></i> Book Group Van</a>
+        </div>
+      </div>
+
+      <!-- Tour Packages -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/tour.jpg" alt="Tour Packages" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Leisure</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-map-marked-alt"></i></div>
+          <div class="service-name">Tour Packages</div>
+          <p class="service-desc">Explore India at your pace with our curated point-to-point tour packages. From Tamil Nadu temple trails to Kerala backwaters — we handle the wheels, you enjoy the views.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Customised itinerary support</li>
+            <li><i class="fas fa-check"></i>Local-knowledge drivers</li>
+            <li><i class="fas fa-check"></i>Multi-day packages available</li>
+            <li><i class="fas fa-check"></i>Flexible pickup &amp; drop cities</li>
+          </ul>
+          <a href="contact.html" class="service-cta"><i class="fas fa-arrow-right"></i> Plan Tour</a>
+        </div>
+      </div>
+
+      <!-- Employee Shuttle -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/Shuttle.jpg" alt="Employee Shuttle" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">HR & Admin</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-shuttle-van"></i></div>
+          <div class="service-name">Employee Shuttle</div>
+          <p class="service-desc">Routed or on-demand shuttle services for IT parks, SEZs, and large offices. Reduce HR headaches with a reliable, trackable daily transport solution.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Fixed routed schedules</li>
+            <li><i class="fas fa-check"></i>GPS-tracked for HR visibility</li>
+            <li><i class="fas fa-check"></i>Scalable fleet from 5 to 500+</li>
+            <li><i class="fas fa-check"></i>Shift-based booking support</li>
+          </ul>
+          <a href="contact.html" class="service-cta"><i class="fas fa-arrow-right"></i> Set Up Shuttle</a>
+        </div>
+      </div>
+
+      <!-- Chauffeur on Demand -->
+      <div class="service-card sr">
+        <div class="service-img">
+          <img src="assets/img/chauffeur.jpg" alt="Chauffeur on Demand" loading="lazy"/>
+          <div class="service-img-overlay"></div>
+          <span class="service-pill">Premium</span>
+        </div>
+        <div class="service-body">
+          <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+          <div class="service-name">Chauffeur on Demand</div>
+          <p class="service-desc">Professional, uniformed chauffeurs available for half-day or full-day bookings. Perfect for VIP client visits, board meetings, and high-stakes executive travel.</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i>Uniformed, trained chauffeurs</li>
+            <li><i class="fas fa-check"></i>Premium sedan &amp; SUV options</li>
+            <li><i class="fas fa-check"></i>4-hr, 8-hr &amp; full-day packages</li>
+            <li><i class="fas fa-check"></i>VIP-grade service standards</li>
+          </ul>
+          <a href="fleet.html" class="service-cta"><i class="fas fa-arrow-right"></i> Book Chauffeur</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ HOW IT WORKS ═══════ -->
+<section class="section-pad how-bg">
+  <div class="container">
+    <div class="how-header sr">
+      <span class="eyebrow">Simple Process</span>
+      <h2 class="section-title">How It Works</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead" style="margin-inline:auto;">Booking with Shubham takes minutes — your car arrives like clockwork.</p>
+    </div>
+    <div class="how-steps">
+      <div class="how-step sr">
+        <div class="how-num">1</div>
+        <h3>Choose Your Service</h3>
+        <p>Pick from our range — airport transfer, outstation, corporate, group or monthly rental. Available online, on WhatsApp, or by call.</p>
+      </div>
+      <div class="how-step sr">
+        <div class="how-num">2</div>
+        <h3>Share Trip Details</h3>
+        <p>Tell us your pickup point, destination, date, time, and passenger count. We handle the rest — no long forms, no confusion.</p>
+      </div>
+      <div class="how-step sr">
+        <div class="how-num">3</div>
+        <h3>Instant Confirmation</h3>
+        <p>Receive your booking confirmation with driver details, vehicle number, and a live-tracking link — typically within 10 minutes.</p>
+      </div>
+      <div class="how-step sr">
+        <div class="how-num">4</div>
+        <h3>Travel in Comfort</h3>
+        <p>Your verified chauffeur arrives on time, in a clean, AC-maintained vehicle. Rate your journey — we improve with every trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ WHY SHUBHAM ═══════ -->
+<section class="section-pad highlights-bg">
+  <div class="container">
+    <div class="highlights-grid">
+      <div class="highlights-img-wrap sr sr-left">
+        <div class="highlights-dots" aria-hidden="true"></div>
+        <img class="highlights-img" src="assets/img/foun.jpeg" alt="Premium Innova Crysta interior"/>
+        <div class="highlights-badge">
+          <div class="highlights-badge-num">100+</div>
+          <div class="highlights-badge-lbl">Premium<br/>Vehicles</div>
+        </div>
+      </div>
+      <div class="sr sr-right">
+        <span class="eyebrow">Service Promise</span>
+        <h2 class="section-title">What Sets Every<br/>Trip Apart</h2>
+        <div class="title-bar"></div>
+        <p style="color:var(--text-muted);font-size:.95rem;line-height:1.85;margin-bottom:1.25rem;">We've served thousands of clients and built our reputation on six non-negotiable service pillars — baked into every booking we accept.</p>
+        <div class="highlights-list">
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fas fa-shield-alt"></i></div>
+            <div><h4>Police-Verified Drivers</h4><p>Every chauffeur undergoes background verification and defensive driving training before their first trip.</p></div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fas fa-map-pin"></i></div>
+            <div><h4>Real-Time GPS Tracking</h4><p>Share a live link with your team or family — know exactly where your vehicle is at every moment.</p></div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fas fa-tools"></i></div>
+            <div><h4>Bi-Weekly Vehicle Inspection</h4><p>Every car in our fleet is serviced and inspected every two weeks. No surprise breakdowns, ever.</p></div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+            <div><h4>Zero Hidden Charges</h4><p>The rate we quote is the rate you pay. Clean GST-compliant invoices, full cost breakdown, no surprises.</p></div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-icon"><i class="fas fa-headset"></i></div>
+            <div><h4>24 × 7 Human Support</h4><p>Not a bot — a real person answers every call, any time of day or night, to resolve issues in minutes.</p></div>
+          </div>
+        </div>
+        <a href="about.html" class="btn-primary"><i class="fas fa-info-circle"></i> Learn More About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FLEET TYPES ═══════ -->
+<section class="section-pad fleet-strip">
+  <div class="container">
+    <div class="fleet-strip-header sr">
+      <span class="eyebrow">Our Fleet</span>
+      <h2 class="section-title">Vehicles for Every Need</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead" style="margin-inline:auto;">From compact sedans to luxury vans — we match the right vehicle to every journey type.</p>
+    </div>
+    <div class="fleet-types-grid">
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-car-side"></i></div>
+        <div class="fleet-type-name">Economy Sedan</div>
+        <div class="fleet-type-ex">Swift Dzire · Toyota Etios</div>
+      </div>
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-car"></i></div>
+        <div class="fleet-type-name">Premium Sedan</div>
+        <div class="fleet-type-ex">Maruti Ciaz · Honda City</div>
+      </div>
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-shuttle-van"></i></div>
+        <div class="fleet-type-name">Family SUV</div>
+        <div class="fleet-type-ex">Ertiga · Kia Carens</div>
+      </div>
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-truck"></i></div>
+        <div class="fleet-type-name">Premium SUV</div>
+        <div class="fleet-type-ex">Toyota Innova Crysta</div>
+      </div>
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-bus-alt"></i></div>
+        <div class="fleet-type-name">Luxury Van</div>
+        <div class="fleet-type-ex">Force Urbania 12 / 16 Seater</div>
+      </div>
+      <div class="fleet-type-card sr">
+        <div class="fleet-type-icon"><i class="fas fa-bus"></i></div>
+        <div class="fleet-type-name">Tempo Traveller</div>
+        <div class="fleet-type-ex">Force 12 / 18 Seater AC</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:2.25rem;" class="sr">
+      <a href="fleet.html" class="btn-primary"><i class="fas fa-car"></i> Explore Full Fleet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CORPORATE PLANS ═══════ -->
+<section class="section-pad corporate-bg">
+  <div class="container">
+    <div class="corporate-header sr">
+      <span class="eyebrow">Corporate Plans</span>
+      <h2 class="section-title">Built for Businesses</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead" style="margin-inline:auto;">Flexible plans designed for companies of every size — from growing startups to enterprise accounts with 100+ trips a month.</p>
+    </div>
+    <div class="corporate-grid">
+      <div class="plan-card sr">
+        <div class="plan-icon"><i class="fas fa-seedling"></i></div>
+        <div class="plan-name">Starter</div>
+        <div class="plan-tagline">For SMEs &amp; growing businesses</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i>Up to 50 trips/month</li>
+          <li><i class="fas fa-check-circle"></i>GST invoice on request</li>
+          <li><i class="fas fa-check-circle"></i>Email &amp; WhatsApp booking</li>
+          <li><i class="fas fa-check-circle"></i>Sedan &amp; SUV access</li>
+          <li><i class="fas fa-check-circle"></i>Single point of contact</li>
+        </ul>
+        <a href="contact.html" class="plan-cta"><i class="fas fa-arrow-right"></i> Get Started</a>
+      </div>
+      <div class="plan-card popular sr">
+        <span class="plan-popular-badge">Most Popular</span>
+        <div class="plan-icon"><i class="fas fa-building"></i></div>
+        <div class="plan-name">Business</div>
+        <div class="plan-tagline">For mid-size companies &amp; IT firms</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i>50–500 trips/month</li>
+          <li><i class="fas fa-check-circle"></i>Monthly GST billing</li>
+          <li><i class="fas fa-check-circle"></i>Dedicated account manager</li>
+          <li><i class="fas fa-check-circle"></i>Full fleet access incl. Tempo</li>
+          <li><i class="fas fa-check-circle"></i>Live GPS visibility portal</li>
+          <li><i class="fas fa-check-circle"></i>Multi-city deployments</li>
+        </ul>
+        <a href="contact.html" class="plan-cta"><i class="fas fa-arrow-right"></i> Request Proposal</a>
+      </div>
+      <div class="plan-card sr">
+        <div class="plan-icon"><i class="fas fa-landmark"></i></div>
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-tagline">For large corporates &amp; event fleets</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i>500+ trips/month</li>
+          <li><i class="fas fa-check-circle"></i>Custom contract &amp; SLA</li>
+          <li><i class="fas fa-check-circle"></i>Dedicated on-site coordinator</li>
+          <li><i class="fas fa-check-circle"></i>Pan-India fleet allocation</li>
+          <li><i class="fas fa-check-circle"></i>Priority support 24 × 7</li>
+          <li><i class="fas fa-check-circle"></i>API &amp; system integration</li>
+        </ul>
+        <a href="contact.html" class="plan-cta"><i class="fas fa-arrow-right"></i> Contact Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FAQ ═══════ -->
+<section class="section-pad faq-bg">
+  <div class="container">
+    <div class="faq-header sr">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="section-title">Common Questions</h2>
+      <div class="title-bar"></div>
+      <p class="section-lead" style="margin-inline:auto;">Everything you need to know before you book — clear, direct answers.</p>
+    </div>
+    <div class="faq-grid" id="faqGrid">
+      <div class="faq-item">
+        <div class="faq-q">How quickly can I get a car confirmed?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">Most bookings are confirmed within 10 minutes via WhatsApp or phone. For same-day bookings, we recommend calling us directly for the fastest confirmation.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you provide GST invoices?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">Yes — every booking comes with a GST-compliant invoice. Corporate clients on monthly accounts receive a consolidated invoice at the end of each billing cycle.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are drivers police-verified?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">Absolutely. Every driver on our platform has undergone background checks, police verification, and completed our defensive driving certification before their first assignment.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if my flight is delayed?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">For airport transfers, our drivers track your flight live. If your flight is delayed, your driver will wait at no extra charge for up to 60 minutes beyond the scheduled arrival time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do you cover cities outside Chennai?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">Yes — we operate across 20+ cities in India including all major metros and Tier-2 cities. Call us or WhatsApp us with your destination and we'll confirm availability instantly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I book a car for multiple days?<span class="faq-arrow"><i class="fas fa-chevron-down"></i></span></div>
+        <div class="faq-a">Yes! We offer multi-day outstation packages, monthly rental contracts, and tour packages. Contact us directly for custom pricing on bookings of 3 days or more.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CTA ═══════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner sr">
+      <span class="eyebrow">Let's Move</span>
+      <h2>Ready to Book Your Next Journey?</h2>
+      <p>Call us, WhatsApp us, or fill in a quick enquiry — and we'll have your booking confirmed in minutes, anywhere in India.</p>
+      <div class="cta-btns">
+        <a href="fleet.html" class="btn-white"><i class="fas fa-car"></i> Book a Car</a>
+        <a href="contact.html" class="btn-outline-white"><i class="fas fa-envelope"></i> Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- FABs -->
+<div class="fabs">
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <button class="fab fab-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tip">WhatsApp Us</span>
+  </button>
+  <button class="fab fab-call" aria-label="Call us">
+    <i class="fas fa-phone"></i>
+    <span class="fab-tip">Call Now</span>
+  </button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

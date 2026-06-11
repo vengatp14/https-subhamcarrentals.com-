@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery – Shubham Car Rentals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link rel="stylesheet" href="assets/css/style.css" />  
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9VG0D2F402"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-9VG0D2F402');
+</script>
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div id="page-loader">
+  <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="loader-logo">
+  <div class="loader-dots"><span></span><span></span><span></span></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="index.html" class="nav-logo" aria-label="Home">
+    <img src="assets/img/SUBHAM_LOGO.png" alt="Shubham Car Rentals Logo" class="nav-logo-img">
+    <div class="nav-logo-text">
+      <div class="nav-logo-name">Shubham Car Rentals</div>
+      <div class="nav-logo-tag">Premium Fleet Solutions</div>
+    </div>
+  </a>
+  <ul class="nav-links" role="list">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="fleet.html">Fleet</a></li>
+    <li><a href="tariff.html">Tariff</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-switch" id="themeSwitch" aria-label="Toggle theme">
+      <i class="fas fa-moon icon-moon"></i>
+      <i class="fas fa-sun icon-sun"></i>
+    </button>
+    <a href="fleet.html" class="btn-booknow">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DROPDOWN -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <a href="index.html"><i class="fas fa-home"></i>Home</a>
+  <a href="about.html"><i class="fas fa-info-circle"></i>About</a>
+  <a href="services.html"><i class="fas fa-gear"></i>Services</a>
+  <a href="fleet.html"><i class="fas fa-car"></i>Fleet</a>
+  <a href="tariff.html"><i class="fas fa-tags"></i>Tariff</a>
+  <a href="gallery.html"><i class="fas fa-image"></i>Gallery</a>
+  <a href="contact.html"><i class="fas fa-envelope"></i>Contact</a>
+  <a href="fleet.html" class="btn-booknow" style="display:block;text-align:center;margin-top:.5rem;">Book Now</a>
+</div>
+
+<!-- BOTTOM MOBILE NAV -->
+<nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+  <div class="bottom-nav-inner">
+    <a href="index.html" class="bottom-nav-item"><i class="fas fa-home"></i></a>
+    <a href="about.html" class="bottom-nav-item"><i class="fas fa-info-circle"></i></a>
+    <a href="services.html" class="bottom-nav-item"><i class="fas fa-gear"></i></a>
+    <a href="fleet.html" class="bottom-nav-item book-btn">
+      <div class="bnav-pill"><i class="fas fa-car"></i></div>
+    </a>
+    <a href="tariff.html" class="bottom-nav-item"><i class="fas fa-tags"></i></a>
+    <a href="gallery.html" class="bottom-nav-item active"><i class="fas fa-image"></i></a>
+    <a href="contact.html" class="bottom-nav-item"><i class="fas fa-envelope"></i></a>
+  </div>
+</nav>
+
+<!-- ═══════ PAGE HERO ═══════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-inner">
+      <div class="sr">
+        <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span>Gallery</span></div>
+        <h1 class="page-hero-title">Our Fleet,<br/>Our <em>Pride</em></h1>
+        <p class="page-hero-sub">A visual tour through Shubham's premium fleet — every vehicle spotless, serviced, and ready to make your journey unforgettable. Browse by category below.</p>
+        <div class="page-hero-stats">
+          <div class="phstat"><div class="phstat-num">100+</div><div class="phstat-lbl">Premium Vehicles</div></div>
+          <div class="phstat"><div class="phstat-num">20+</div><div class="phstat-lbl">Photos</div></div>
+          <div class="phstat"><div class="phstat-num">20+</div><div class="phstat-lbl">Cities Covered</div></div>
+        </div>
+      </div>
+      <div class="sr sr-right">
+        <div class="hero-mosaic">
+          <img class="hero-mosaic-img" src="assets/img/car1.jpeg" alt="Luxury sedan"/>
+          <img class="hero-mosaic-img" src="assets/img/crysta1.jpeg" alt="Innova Crysta"/>
+          <img class="hero-mosaic-img" src="assets/img/swift.jpg" alt="Tempo Traveller"/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FILTER TABS ═══════ -->
+<div class="gallery-filters-section" id="filtersBar">
+  <div class="container">
+    <div class="filters-inner">
+      <button class="filter-btn active" data-filter="all">
+        <i class="fas fa-th"></i> All Photos <span class="filter-count">11</span>
+      </button>
+      <button class="filter-btn" data-filter="sedan">
+        <i class="fas fa-car-side"></i> Sedans <span class="filter-count">3</span>
+      </button>
+      <button class="filter-btn" data-filter="suv">
+        <i class="fas fa-truck"></i> SUVs <span class="filter-count">3</span>
+      </button>
+      <button class="filter-btn" data-filter="group">
+        <i class="fas fa-bus"></i> Group Travel <span class="filter-count">2</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ GALLERY GRID ═══════ -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="gallery-header sr">
+      <span class="eyebrow">Photo Gallery</span>
+      <h2 class="section-title">Explore Our World</h2>
+      <div class="title-bar"></div>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <!-- SEDANS -->
+      <!-- <div class="gallery-item sr" data-category="sedan" data-title="Maruti Swift Dzire" data-tag="Economy Sedan" data-src="assets/img/swift.jpg">
+        <img src="assets/img/swift.jpg" alt="Maruti Swift Dzire" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Maruti Swift Dzire</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Economy Sedan</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div> -->
+
+      <div class="gallery-item sr" data-category="sedan" data-title="Honda City Interior" data-tag="Premium Sedan" data-src="assets/img/honda.jpeg">
+        <img src="assets/img/honda.jpeg" alt="Honda City Interior" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Honda City</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Premium Sedan</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SUV -->
+      <div class="gallery-item sr" data-category="suv" data-title="Toyota Innova Crysta" data-tag="Premium SUV" data-src="assets/img/crysta.jpeg">
+        <img src="assets/img/crysta.jpeg" alt="Innova Crysta" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Toyota Innova Crysta</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Premium SUV</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SEDAN -->
+      <div class="gallery-item sr" data-category="sedan" data-title="Maruti Ciaz — Rear View" data-tag="Premium Sedan" data-src="assets/img/grp.jpg">
+        <img src="assets/img/grp.jpg" alt="Maruti Ciaz" loading="lazy"/>
+        <!-- <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Maruti Ciaz — Rear View</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Premium Sedan</span>
+        </div> -->
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SUV -->
+      <div class="gallery-item sr" data-category="suv" data-title="Ertiga Family SUV" data-tag="Family SUV" data-src="assets/img/innovahvp.jpg">
+        <img src="assets/img/innovahvp.jpg" alt="Ertiga SUV" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Ertiga Family SUV</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Family SUV</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- GROUP -->
+      <div class="gallery-item sr" data-category="group" data-title="Force Urbania — Luxury Van" data-tag="Luxury Van" data-src="assets/img/force16.jpg">
+        <img src="assets/img/force16.jpg" alt="Force Urbania" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Force Urbania — Luxury Van</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Luxury Van</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SEDAN -->
+      <div class="gallery-item sr" data-category="sedan" data-title="Founder Receiving Luxury Car Delivery" data-tag="Vehicle Handover" data-src="assets/img/foun.jpeg">
+  <img src="assets/img/foun.jpeg" alt="Founder Receiving Car" loading="lazy"/>
+  <div class="gallery-item-overlay">
+    <div class="gallery-item-title">Operations Manager Receiving Car Delivery</div>
+    <span class="gallery-item-tag"><i class="fas fa-tag"></i> Vehicle Handover</span>
+  </div>
+  <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+</div>
+
+<!-- CORPORATE -->
+<div class="gallery-item sr" data-category="corporate" data-title="Corporate Travel Documentation Process" data-tag="Paper Work & Verification" data-src="assets/img/abt.jpg">
+  <img src="assets/img/abt.jpg" alt="Paper Work Process" loading="lazy"/>
+  <div class="gallery-item-overlay">
+    <div class="gallery-item-title">Documentation Handover</div>
+    <span class="gallery-item-tag"><i class="fas fa-tag"></i> Paper Work & Verification</span>
+  </div>
+  <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+</div>
+
+      <!-- SUV -->
+      <div class="gallery-item sr" data-category="suv" data-title="Innova Crysta — Exterior Detail" data-tag="Premium SUV" data-src="assets/img/crysta1.jpeg">
+        <img src="assets/img/crysta1.jpeg" alt="Innova Crysta Exterior" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Innova Crysta — Exterior Detail</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Premium SUV</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- CHAUFFEUR -->
+      <!-- <div class="gallery-item sr" data-category="chauffeur" data-title="Meet & Greet — Chennai Airport" data-tag="Airport Transfer" data-src="assets/img/honda.jpeg">
+        <img src="assets/img/honda.jpeg" alt="Airport Meet & Greet" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Meet &amp; Greet — Chennai Airport</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Airport Transfer</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div> -->
+
+      <!-- GROUP -->
+      <div class="gallery-item sr" data-category="group" data-title="Corporate Offsite — 18 Seater" data-tag="Group Travel" data-src="assets/img/tempo.jpg">
+        <img src="assets/img/tempo.jpg" alt="Corporate Offsite" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Corporate Offsite — 18 Seater</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Group Travel</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SEDAN -->
+      <div class="gallery-item sr" data-category="sedan" data-title="Swift Dzire — Night Transfer" data-tag="Economy Sedan" data-src="assets/img/seden1.jpeg">
+        <img src="assets/img/seden1.jpeg" alt="Swift Dzire Night" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Swift Dzire</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Economy Sedan</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- SUV -->
+      <!-- <div class="gallery-item sr" data-category="suv" data-title="Kia Carens — Family SUV" data-tag="Family SUV" data-src="assets/img/carens.jpg">
+        <img src="assets/img/ca" alt="Kia Carens" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Kia Carens — Family SUV</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Family SUV</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div> -->
+
+      <!-- SEDAN -->
+      <div class="gallery-item sr" data-category="sedan" data-title="Ciaz — Premium Outstation" data-tag="Premium Sedan" data-src="assets/img/ciaz.jpg">
+        <img src="assets/img/ciaz.jpg" alt="Ciaz Outstation" loading="lazy"/>
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-title">Ciaz — Premium Outstation</div>
+          <span class="gallery-item-tag"><i class="fas fa-tag"></i> Premium Sedan</span>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+    
+    </div><!-- /gallery-grid -->
+
+  </div>
+</section>
+
+<!-- ═══════ STATS STRIP ═══════ -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="stats-strip-inner">
+      <div class="stat-item"><div class="stat-num">100+</div><div class="stat-lbl">Premium Vehicles</div></div>
+      <div class="stat-item"><div class="stat-num">50+</div><div class="stat-lbl">Corporate Clients</div></div>
+      <div class="stat-item"><div class="stat-num">20+</div><div class="stat-lbl">Cities Covered</div></div>
+      <div class="stat-item"><div class="stat-num">4.9★</div><div class="stat-lbl">Average Rating</div></div>
+      <div class="stat-item"><div class="stat-num">8+</div><div class="stat-lbl">Years of Excellence</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ CTA ═══════ -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-inner sr">
+      <span class="eyebrow">Ready to Ride?</span>
+      <h2>See Something You Like? Book It Today.</h2>
+      <p>Every vehicle you see here is maintained to the highest standard, crewed by a verified chauffeur, and available across 20+ cities in India.</p>
+      <div class="cta-btns">
+        <a href="fleet.html" class="btn-white"><i class="fas fa-car"></i> Book a Car</a>
+        <a href="contact.html" class="btn-outline-white"><i class="fas fa-envelope"></i> Get a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-icon"><i class="fas fa-car-side"></i></div>
+          <span class="footer-logo-name">Shubham Car Rentals</span>
+        </div>
+        <p>India's most trusted car rental brand — serving 20+ cities with a premium fleet and dedicated concierge support. Founded in Chennai since 2017.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="fleet.html">Fleet</a></li>
+          <li><a href="tariff.html">Full Tariff</a></li>
+          <li><a href="index.html#testimonials">Testimonials</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="tariff.html">Airport Transfers</a></li>
+          <li><a href="tariff.html">Corporate Travel</a></li>
+          <li><a href="tariff.html">Outstation Trips</a></li>
+          <li><a href="tariff.html">Monthly Rentals</a></li>
+          <li><a href="tariff.html">Wedding Cars</a></li>
+          <li><a href="tariff.html">Tour Packages</a></li>
+          <li><a href="tariff.html">Group Travel</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i>No. 36, 2nd Street, Subha Mangala Avenue, Mannivakkam, Chennai – 600 048</li>
+          <li><i class="fas fa-phone"></i> +91 98847 72416</li>
+          <li><i class="fas fa-envelope"></i> bookings@subhamcarrentals.com</li>
+          <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+          <!-- <li><i class="bi bi-whatsapp"></i> WhatsApp Booking Available</li> -->
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 <span class="accent">Shubham Car Rentals</span>. All rights reserved.</span>
+      <span>Developed by<a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" style="color: #ff4d4f;"> SDGD</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lbClose" aria-label="Close"><i class="fas fa-times"></i></button>
+    <div class="lightbox-nav">
+      <button class="lb-nav-btn" id="lbPrev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+      <button class="lb-nav-btn" id="lbNext" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <img class="lightbox-img" id="lbImg" src="" alt=""/>
+    <div class="lightbox-caption">
+      <h3 id="lbTitle"></h3>
+      <span id="lbTag"></span>
+    </div>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+</div>
+
+<!-- FABs -->
+<div class="fabs">
+  <button id="go-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <button class="fab fab-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="fab-tip">WhatsApp Us</span>
+  </button>
+  <button class="fab fab-call" aria-label="Call us">
+    <i class="fas fa-phone"></i>
+    <span class="fab-tip">Call Now</span>
+  </button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
